@@ -791,7 +791,7 @@
    "pct": 50,
    "now": 399.5,
    "was": 799.99,
-   "stock": "1 left",
+   "stock": "2 in stock",
    "img": "https://images.thdstatic.com/productImages/29149107-b5f7-4bf4-a6f6-29020537f739/svn/traeger-flat-top-grills-tf2nn46dn-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
@@ -939,7 +939,7 @@
    "url": "https://www.homedepot.com/s/1.5%20cu.%20ft.%201000-Watt%20Countertop%20Microwave%20with%20Air%20Fry%20and%20Convection%20in%20Stainl"
   }
  ],
- "updated": "Nov 28, 05:11 AM ET",
+ "updated": "Nov 28, 01:50 PM ET",
  "status": {
   "PennyCentral": 56,
   "Penny Recon": 57,
@@ -998,24 +998,47 @@
    "sku": "215-583",
    "name": "12 inch Rough In Two-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
    "retail": 99.0,
-   "reports": 205,
+   "reports": 207,
    "states": 37,
    "fl": 17,
    "lee": false,
    "fl_cities": "Clearwater, Riverview, Miami, Naples",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": true,
-   "score": 5355.4,
+   "score": 5365.0,
    "img": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/215583"
+  },
+  {
+   "sku": "168-674",
+   "name": "800 lb. Capacity D-Handle Hand Truck",
+   "retail": 79.0,
+   "reports": 98,
+   "states": 23,
+   "fl": 5,
+   "lee": true,
+   "fl_cities": "Pace, Boynton Beach, Tallahassee, Fort Myers",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": true,
+   "score": 3875.0,
+   "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/168674"
   },
   {
    "sku": "1004-372-760",
@@ -1083,29 +1106,6 @@
    "url": "https://www.homedepot.com/s/1010213069"
   },
   {
-   "sku": "168-674",
-   "name": "800 lb. Capacity D-Handle Hand Truck",
-   "retail": 79.0,
-   "reports": 97,
-   "states": 23,
-   "fl": 4,
-   "lee": false,
-   "fl_cities": "Pace, Boynton Beach, Tallahassee",
-   "last": "Today",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 1885.4,
-   "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/168674"
-  },
-  {
    "sku": "1006-104-733",
    "name": "Floodlight Cam Wired Pro - Smart Security Video Camera with 2-LED Lights, Dual Band Wi-Fi, 3D Motion Detection, White",
    "retail": 229.99,
@@ -1154,19 +1154,19 @@
    "sku": "1006-374-596",
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
    "retail": 69.97,
-   "reports": 51,
-   "states": 18,
+   "reports": 57,
+   "states": 21,
    "fl": 5,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 1315.1,
+   "score": 1350.6,
    "img": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -1223,12 +1223,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 931.5,
    "img": "",
@@ -1266,11 +1266,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 597.7,
    "img": "",
@@ -1351,11 +1351,11 @@
    "fl": 7,
    "lee": true,
    "fl_cities": "Daytona Beach, Fort Myers, Oviedo, Tampa",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": true,
    "score": 497.9,
    "img": "",
@@ -1435,11 +1435,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 417.5,
    "img": "",
@@ -1494,20 +1494,20 @@
    "sku": "1012-388-248",
    "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
    "retail": 19.88,
-   "reports": 126,
+   "reports": 127,
    "states": 28,
    "fl": 2,
    "lee": false,
    "fl_cities": "Panama City",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 407.0,
+   "score": 407.7,
    "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -1517,20 +1517,20 @@
    "sku": "1004-296-682",
    "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
    "retail": 39.99,
-   "reports": 11,
+   "reports": 12,
    "states": 9,
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 333.0,
+   "score": 342.6,
    "img": "https://images.thdstatic.com/productImages/384c9180-6a39-41c8-9dda-18b5135718c7/svn/white-ring-floodlights-5b11s8-wen0-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -1655,11 +1655,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 190.1,
    "img": "",
@@ -1687,6 +1687,27 @@
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
    "url": "https://www.homedepot.com/s/342574"
+  },
+  {
+   "sku": "277-533",
+   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
+   "retail": 34.98,
+   "reports": 8,
+   "states": 4,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 174.3,
+   "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "url": "https://www.homedepot.com/s/277533"
   },
   {
    "sku": "1014-161-742",
@@ -1818,27 +1839,6 @@
    "url": "https://www.homedepot.com/s/1007077866"
   },
   {
-   "sku": "277-533",
-   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
-   "retail": 34.98,
-   "reports": 5,
-   "states": 3,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 147.3,
-   "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
-   "zone": "Outdoor / Garden",
-   "where": "Garden center or outdoor living, usually outside or at the front",
-   "url": "https://www.homedepot.com/s/277533"
-  },
-  {
    "sku": "1012-617-244",
    "name": "Full Length Grill Cover for Flatrock 2 Zone Flat Top",
    "retail": 89.99,
@@ -1910,12 +1910,12 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "West Palm Beach, Orange Park",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 130.6,
    "img": "",
@@ -1953,11 +1953,11 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "Vero Beach, Fort Pierce, Melbourne, Jacksonville",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 108.5,
    "img": "",
@@ -2142,11 +2142,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 60.6,
    "img": "",
@@ -2163,11 +2163,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Tampa, Melbourne",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 54.5,
    "img": "",
@@ -2205,12 +2205,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 51.0,
    "img": "",
@@ -2269,11 +2269,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Melbourne",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 44.4,
    "img": "",
@@ -2353,11 +2353,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Melbourne",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 37.8,
    "img": "",
@@ -2395,11 +2395,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 32.9,
    "img": "",
@@ -2599,27 +2599,6 @@
    "url": "https://www.homedepot.com/s/1003076275"
   },
   {
-   "sku": "1010-494-291",
-   "name": "12-24 AWG Adjustable Compact Wire Stripper / Cutter with Dipped Grip",
-   "retail": 11.97,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Middleburg",
-   "last": "3 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 21,
-   "swfl": false,
-   "score": 16.5,
-   "img": "",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/1010494291"
-  },
-  {
    "sku": "1014-585-143",
    "name": "13 in. 1 Multi Tool",
    "retail": 9.19,
@@ -2704,6 +2683,27 @@
    "url": "https://www.homedepot.com/s/1004682323"
   },
   {
+   "sku": "1010-494-291",
+   "name": "12-24 AWG Adjustable Compact Wire Stripper / Cutter with Dipped Grip",
+   "retail": 11.97,
+   "reports": 2,
+   "states": 2,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Middleburg",
+   "last": "4 weeks ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 28,
+   "swfl": false,
+   "score": 8.3,
+   "img": "",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/1010494291"
+  },
+  {
    "sku": "1009-872-069",
    "name": "Conyer 20 in. Indoor/Wet Outdoor 3-Speed Anywhere Fan Silver with Convenient Hanging Hook",
    "retail": 0,
@@ -2775,11 +2775,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Leesburg",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 3.1,
    "img": "",
