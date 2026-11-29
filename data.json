@@ -43,20 +43,6 @@
    "url": "https://www.homedepot.com/s/19%20oz.%20KHD%20Heavy-Duty%20Degreaser%20and%20Cleaner%2C%20Aerosol%20Spray"
   },
   {
-   "city": "Naples",
-   "brand": "",
-   "name": "19 oz. KHD Heavy-Duty Degreaser and Cleaner, Aerosol Spray",
-   "pct": 89,
-   "now": 1.4,
-   "was": 13.36,
-   "stock": "",
-   "img": "https://images.thdstatic.com/productImages/e526a35c-ac61-4f88-beb9-f5daab5245e7/svn/electrical-grease-lubricants-900690-64_400.jpg",
-   "zone": "Paint",
-   "where": "Front or side of store, paint desk area",
-   "lee": false,
-   "url": "https://www.homedepot.com/s/19%20oz.%20KHD%20Heavy-Duty%20Degreaser%20and%20Cleaner%2C%20Aerosol%20Spray"
-  },
-  {
    "city": "Fort Myers",
    "brand": "STZ",
    "name": "1/2 in. x 10 in. Black Steel",
@@ -435,6 +421,20 @@
    "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Compact%20Smoke%20Detector%2C%2010SDR"
   },
   {
+   "city": "Naples",
+   "brand": "Kidde",
+   "name": "AA Battery-Powered Compact Smoke Detector, 10SDR",
+   "pct": 80,
+   "now": 3.79,
+   "was": 18.97,
+   "stock": "253 in stock",
+   "img": "https://images.thdstatic.com/productImages/b36fd61f-560b-4370-9390-60f7c0d93ce7/svn/kidde-smoke-detectors-21031428-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "lee": false,
+   "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Compact%20Smoke%20Detector%2C%2010SDR"
+  },
+  {
    "city": "Fort Myers",
    "brand": "Universal Security Instruments",
    "name": "9-Volt Battery Operated Smoke Detector with Photoelectric Sensor",
@@ -791,7 +791,7 @@
    "pct": 50,
    "now": 399.5,
    "was": 799.99,
-   "stock": "2 in stock",
+   "stock": "1 left",
    "img": "https://images.thdstatic.com/productImages/29149107-b5f7-4bf4-a6f6-29020537f739/svn/traeger-flat-top-grills-tf2nn46dn-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
@@ -805,7 +805,7 @@
    "pct": 50,
    "now": 199.5,
    "was": 399.0,
-   "stock": "6 in stock",
+   "stock": "2 in stock",
    "img": "https://images.thdstatic.com/productImages/bee2c96d-c999-4a8f-9e82-f7ed1a2989cd/svn/dewalt-cordless-chainsaws-dccs677b-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
@@ -939,7 +939,7 @@
    "url": "https://www.homedepot.com/s/1.5%20cu.%20ft.%201000-Watt%20Countertop%20Microwave%20with%20Air%20Fry%20and%20Convection%20in%20Stainl"
   }
  ],
- "updated": "Nov 28, 07:26 PM ET",
+ "updated": "Nov 29, 03:37 AM ET",
  "status": {
   "PennyCentral": 56,
   "Penny Recon": 57,
@@ -953,19 +953,19 @@
    "sku": "1008-626-687",
    "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
    "retail": 3836.99,
-   "reports": 17,
-   "states": 12,
+   "reports": 19,
+   "states": 13,
    "fl": 4,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 48897.8,
+   "score": 50559.8,
    "img": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
@@ -980,13 +980,13 @@
    "fl": 18,
    "lee": false,
    "fl_cities": "West Palm Beach, Brandon, Yulee, Key West",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 6007.2,
    "img": "https://images.thdstatic.com/productImages/64e0d2df-d615-4342-9aae-229886bfcc8a/svn/ryobi-stick-vacuums-pblsv716b-64_400.jpg",
@@ -998,7 +998,7 @@
    "sku": "215-583",
    "name": "12 inch Rough In Two-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
    "retail": 99.0,
-   "reports": 209,
+   "reports": 211,
    "states": 37,
    "fl": 17,
    "lee": false,
@@ -1011,7 +1011,7 @@
    ],
    "age": 0,
    "swfl": true,
-   "score": 5374.6,
+   "score": 5384.1,
    "img": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
@@ -1026,13 +1026,13 @@
    "fl": 5,
    "lee": true,
    "fl_cities": "Pace, Boynton Beach, Tallahassee, Fort Myers",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": true,
    "score": 3908.0,
    "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
@@ -1049,40 +1049,18 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "3 days ago",
+   "last": "4 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 3,
+   "age": 4,
    "swfl": false,
-   "score": 3703.5,
+   "score": 3086.2,
    "img": "https://images.thdstatic.com/productImages/168e4060-a20d-4665-9db6-29e67b268842/svn/ridgid-portable-table-saws-r4514-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/1004372760"
-  },
-  {
-   "sku": "1013-220-221",
-   "name": "2 in. Cordless 0\u00b0 Straight Nail Coil Siding And Fencing Nailer",
-   "retail": 489.0,
-   "reports": 5,
-   "states": 3,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Clermont",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 3346.2,
-   "img": "https://images.thdstatic.com/productImages/d6f953cf-91eb-4abe-89c6-0dc721dc5be4/svn/paslode-siding-nailers-919100-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1013220221"
   },
   {
    "sku": "1010-213-069",
@@ -1106,26 +1084,26 @@
    "url": "https://www.homedepot.com/s/1010213069"
   },
   {
-   "sku": "1006-104-733",
-   "name": "Floodlight Cam Wired Pro - Smart Security Video Camera with 2-LED Lights, Dual Band Wi-Fi, 3D Motion Detection, White",
-   "retail": 229.99,
-   "reports": 11,
-   "states": 7,
+   "sku": "1013-220-221",
+   "name": "2 in. Cordless 0\u00b0 Straight Nail Coil Siding And Fencing Nailer",
+   "retail": 489.0,
+   "reports": 5,
+   "states": 3,
    "fl": 2,
    "lee": false,
-   "fl_cities": "Lakeland",
-   "last": "3 days ago",
+   "fl_cities": "Clermont",
+   "last": "2 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 3,
+   "age": 2,
    "swfl": false,
-   "score": 1659.6,
-   "img": "https://images.thdstatic.com/productImages/3754c738-a5d4-440d-a7c3-04e4ab025b12/svn/white-ring-floodlights-b0cg6vffvl-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1006104733"
+   "score": 2677.0,
+   "img": "https://images.thdstatic.com/productImages/d6f953cf-91eb-4abe-89c6-0dc721dc5be4/svn/paslode-siding-nailers-919100-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1013220221"
   },
   {
    "sku": "1004-871-058",
@@ -1136,13 +1114,13 @@
    "fl": 1,
    "lee": true,
    "fl_cities": "Cape Coral",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": true,
    "score": 1519.8,
    "img": "https://images.thdstatic.com/productImages/09cbb8f3-73f2-41c8-af8a-3fcacfa515fe/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-wall-sconces-28616-hbur-64_400.jpg",
@@ -1159,18 +1137,40 @@
    "fl": 6,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 1472.4,
    "img": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1006374596"
+  },
+  {
+   "sku": "1006-104-733",
+   "name": "Floodlight Cam Wired Pro - Smart Security Video Camera with 2-LED Lights, Dual Band Wi-Fi, 3D Motion Detection, White",
+   "retail": 229.99,
+   "reports": 11,
+   "states": 7,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Lakeland",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 1383.0,
+   "img": "https://images.thdstatic.com/productImages/3754c738-a5d4-440d-a7c3-04e4ab025b12/svn/white-ring-floodlights-b0cg6vffvl-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1006104733"
   },
   {
    "sku": "1003-619-901",
@@ -1181,38 +1181,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 1186.3,
-   "img": "https://images.thdstatic.com/productImages/b8a0bbe2-2b2f-480b-9563-8abcadc21ec7/svn/home-decorators-collection-bathroom-vanities-with-tops-pplnkwht36d-64_400.jpg",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1003619901"
-  },
-  {
-   "sku": "1006-675-268",
-   "name": "Tupelo 30 in. W X 19 in. D X 34 in. H Single Sink Bath Vanity In Midnight Blu...",
-   "retail": 329.0,
-   "reports": 3,
-   "states": 2,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
    "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
    "age": 1,
    "swfl": false,
-   "score": 1145.9,
-   "img": "https://images.thdstatic.com/productImages/bf0fea83-f9c7-4009-979a-24f9005f76cf/svn/home-decorators-collection-bathroom-vanities-with-tops-tupelo-30mb-64_400.jpg",
+   "score": 1186.3,
+   "img": "https://images.thdstatic.com/productImages/b8a0bbe2-2b2f-480b-9563-8abcadc21ec7/svn/home-decorators-collection-bathroom-vanities-with-tops-pplnkwht36d-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1006675268"
+   "url": "https://www.homedepot.com/s/1003619901"
   },
   {
    "sku": "1007-473-601",
@@ -1223,11 +1202,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 966.7,
    "img": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_400.jpg",
@@ -1256,6 +1235,27 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1003619907"
+  },
+  {
+   "sku": "1006-675-268",
+   "name": "Tupelo 30 in. W X 19 in. D X 34 in. H Single Sink Bath Vanity In Midnight Blu...",
+   "retail": 329.0,
+   "reports": 3,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "2 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 2,
+   "swfl": false,
+   "score": 916.7,
+   "img": "https://images.thdstatic.com/productImages/bf0fea83-f9c7-4009-979a-24f9005f76cf/svn/home-decorators-collection-bathroom-vanities-with-tops-tupelo-30mb-64_400.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1006675268"
   },
   {
    "sku": "1014-119-123",
@@ -1308,39 +1308,18 @@
    "fl": 3,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 573.6,
    "img": "https://images.thdstatic.com/productImages/5ceb4e00-0132-4958-8813-e48f5f633224/svn/monaco-oak-lifeproof-vinyl-plank-flooring-652295314948-64_400.jpg",
    "zone": "Building Materials / Flooring",
    "where": "Back of store, flooring and lumber",
    "url": "https://www.homedepot.com/s/1014175343"
-  },
-  {
-   "sku": "1008-568-658",
-   "name": "3000 Series 36 in. X 80 in. Charcoal Gray Left-Hand Full View Interchangeable...",
-   "retail": 299.0,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "3 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 3,
-   "swfl": false,
-   "score": 568.7,
-   "img": "https://images.thdstatic.com/productImages/4e421110-ab52-4a80-8827-4741ba20bf4a/svn/charcoal-gray-andersen-storm-doors-95420-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1008568658"
   },
   {
    "sku": "1008-625-777",
@@ -1406,6 +1385,27 @@
    "url": "https://www.homedepot.com/s/1011853170"
   },
   {
+   "sku": "1008-568-658",
+   "name": "3000 Series 36 in. X 80 in. Charcoal Gray Left-Hand Full View Interchangeable...",
+   "retail": 299.0,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 473.9,
+   "img": "https://images.thdstatic.com/productImages/4e421110-ab52-4a80-8827-4741ba20bf4a/svn/charcoal-gray-andersen-storm-doors-95420-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1008568658"
+  },
+  {
    "sku": "1008-631-746",
    "name": "800 lbs. Capacity 2-in-1 Convertible Hand Truck",
    "retail": 159.98,
@@ -1448,28 +1448,6 @@
    "url": "https://www.homedepot.com/s/1004869199"
   },
   {
-   "sku": "1006-423-739",
-   "name": "Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light",
-   "retail": 69.97,
-   "reports": 25,
-   "states": 14,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "7 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 415.9,
-   "img": "https://images.thdstatic.com/productImages/e2b8342a-eeef-4664-a047-e4a0a767a33d/svn/black-home-decorators-collection-vanity-lighting-knt1303ax-02-64_400.jpg",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1006423739"
-  },
-  {
    "sku": "1005-447-581",
    "name": "5-Tier Steel Wire Shelving Unit With Casters In Chrome (48 in. W X 72 in. H X...",
    "retail": 159.0,
@@ -1478,11 +1456,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 411.0,
    "img": "https://images.thdstatic.com/productImages/8bf65127-7ca9-4af4-9ce0-1b8c1508dbb2/svn/chrome-hdx-freestanding-shelving-units-eh-wsthdus-505-64_400.jpg",
@@ -1494,20 +1472,20 @@
    "sku": "1012-388-248",
    "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
    "retail": 19.88,
-   "reports": 128,
+   "reports": 129,
    "states": 28,
    "fl": 2,
    "lee": false,
    "fl_cities": "Panama City",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
-   "score": 408.3,
+   "score": 409.0,
    "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -1517,24 +1495,45 @@
    "sku": "1004-296-682",
    "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
    "retail": 39.99,
-   "reports": 13,
-   "states": 10,
+   "reports": 15,
+   "states": 11,
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
-   "score": 351.5,
+   "score": 367.8,
    "img": "https://images.thdstatic.com/productImages/384c9180-6a39-41c8-9dda-18b5135718c7/svn/white-ring-floodlights-5b11s8-wen0-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1004296682"
+  },
+  {
+   "sku": "1004-153-623",
+   "name": "TRINITY Black Anthracite 5-Tier Steel Wire Shelving Unit (48 in. W x 72 in. H x 18 in. D)",
+   "retail": 159.0,
+   "reports": 2,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "7 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 7,
+   "swfl": false,
+   "score": 318.0,
+   "img": "",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/1004153623"
   },
   {
    "sku": "564-184",
@@ -1545,40 +1544,18 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 281.2,
    "img": "https://images.thdstatic.com/productImages/5771b8a0-5aa3-4005-ae37-ba4908766d4a/svn/chrome-hdx-freestanding-shelving-units-31436ps-1-64_400.jpg",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/564184"
-  },
-  {
-   "sku": "1004-153-623",
-   "name": "TRINITY Black Anthracite 5-Tier Steel Wire Shelving Unit (48 in. W x 72 in. H x 18 in. D)",
-   "retail": 159.0,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "8 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 8,
-   "swfl": false,
-   "score": 274.3,
-   "img": "",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/1004153623"
   },
   {
    "sku": "1013-662-637",
@@ -1589,17 +1566,62 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 259.9,
    "img": "https://images.thdstatic.com/productImages/87f74ea2-aba9-40d1-8e1a-5d5eeae836e1/svn/peak-products-cable-railings-36411-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1013662637"
+  },
+  {
+   "sku": "1015-277-793",
+   "name": "20 gal. Heavy-Duty Moving And Storage Bag Gray Polypropylene (2-Pack)",
+   "retail": 19.99,
+   "reports": 18,
+   "states": 13,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Palm Bay",
+   "last": "Yesterday",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 1,
+   "swfl": false,
+   "score": 252.7,
+   "img": "https://images.thdstatic.com/productImages/13196282-954f-4fed-b0ac-584fb0a725f9/svn/durasack-storage-bins-wp-movg-2pk-64_400.jpg",
+   "zone": "Storage / Organization",
+   "where": "Middle of store, storage aisles",
+   "url": "https://www.homedepot.com/s/1015277793"
+  },
+  {
+   "sku": "1006-423-739",
+   "name": "Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light",
+   "retail": 69.97,
+   "reports": 25,
+   "states": 14,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "8 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 249.5,
+   "img": "https://images.thdstatic.com/productImages/e2b8342a-eeef-4664-a047-e4a0a767a33d/svn/black-home-decorators-collection-vanity-lighting-knt1303ax-02-64_400.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1006423739"
   },
   {
    "sku": "155-180",
@@ -1610,19 +1632,40 @@
    "fl": 7,
    "lee": false,
    "fl_cities": "Orange Park, St. Augustine, Jacksonville, Palatka",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 228.4,
    "img": "https://images.thdstatic.com/productImages/740ce6aa-bd6c-49e1-b56e-18bb69fc48ea/svn/black-commercial-electric-surge-protectors-ylpt-43b-64_400.jpg",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/155180"
+  },
+  {
+   "sku": "277-533",
+   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
+   "retail": 34.98,
+   "reports": 17,
+   "states": 8,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 222.9,
+   "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "url": "https://www.homedepot.com/s/277533"
   },
   {
    "sku": "1008-778-891",
@@ -1633,12 +1676,12 @@
    "fl": 3,
    "lee": false,
    "fl_cities": "Port St. Lucie, Oviedo",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 222.1,
    "img": "https://images.thdstatic.com/productImages/5b5d1ce8-b378-469b-99d5-79fb4143a223/svn/dewalt-drill-attachments-dwamra38-64_400.jpg",
@@ -1647,25 +1690,25 @@
    "url": "https://www.homedepot.com/s/1008778891"
   },
   {
-   "sku": "277-533",
-   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
-   "retail": 34.98,
-   "reports": 12,
-   "states": 6,
+   "sku": "1014-896-259",
+   "name": "Paige Semi Professional Single Handle Pull-Down Kitchen Faucet With Rotatable...",
+   "retail": 83.0,
+   "reports": 1,
+   "states": 1,
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
-   "score": 199.8,
-   "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
-   "zone": "Outdoor / Garden",
-   "where": "Garden center or outdoor living, usually outside or at the front",
-   "url": "https://www.homedepot.com/s/277533"
+   "score": 197.3,
+   "img": "https://images.thdstatic.com/productImages/0c777e21-ac49-4a13-8f94-7ad5ba11f435/svn/stainless-steel-glacier-bay-pull-down-kitchen-faucets-rf422052-64_400.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1014896259"
   },
   {
    "sku": "1006-423-742",
@@ -1718,40 +1761,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 172.8,
    "img": "https://images.thdstatic.com/productImages/45e219c9-9589-4ae6-b927-21953767bda7/svn/peak-aluminum-railing-deck-railing-systems-42603-64_400.jpg",
    "zone": "Heating & Cooling",
    "where": "Middle-back, HVAC aisles",
    "url": "https://www.homedepot.com/s/1014161742"
-  },
-  {
-   "sku": "1015-277-793",
-   "name": "20 gal. Heavy-Duty Moving And Storage Bag Gray Polypropylene (2-Pack)",
-   "retail": 19.99,
-   "reports": 17,
-   "states": 13,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Palm Bay",
-   "last": "6 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 6,
-   "swfl": false,
-   "score": 165.6,
-   "img": "https://images.thdstatic.com/productImages/13196282-954f-4fed-b0ac-584fb0a725f9/svn/durasack-storage-bins-wp-movg-2pk-64_400.jpg",
-   "zone": "Storage / Organization",
-   "where": "Middle of store, storage aisles",
-   "url": "https://www.homedepot.com/s/1015277793"
   },
   {
    "sku": "1012-697-616",
@@ -1762,11 +1782,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 165.1,
    "img": "https://images.thdstatic.com/productImages/1846c0fa-6b25-4ad3-9a54-e21899fa2062/svn/wayne-canyon-oak-home-decorators-collection-vinyl-plank-flooring-hl0002-64_400.jpg",
@@ -1783,11 +1803,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 156.9,
    "img": "https://images.thdstatic.com/productImages/b2c97f1c-9606-4211-93cd-f278a084aacf/svn/peak-aluminum-railing-deck-railing-systems-36615-64_400.jpg",
@@ -1815,28 +1835,6 @@
    "zone": "Electronics / Smart Home",
    "where": "Front or middle, near electrical or smart home endcaps",
    "url": "https://www.homedepot.com/s/1008733799"
-  },
-  {
-   "sku": "1007-077-866",
-   "name": "Higgins 56.25 in. Black Tripod Floor Lamp With Round Base",
-   "retail": 30.29,
-   "reports": 3,
-   "states": 3,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 151.7,
-   "img": "https://images.thdstatic.com/productImages/5d2131c7-0c02-4209-931d-48aa92a46c79/svn/black-hampton-bay-floor-lamps-24122-000-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1007077866"
   },
   {
    "sku": "1012-617-244",
@@ -1924,25 +1922,26 @@
    "url": "https://www.homedepot.com/s/1010362919"
   },
   {
-   "sku": "1005-617-865",
-   "name": "15 Amp White Duplex Tamper-Resistant Outlets With 6 Amp USB Dual Type-C Power...",
-   "retail": 39.99,
-   "reports": 2,
-   "states": 2,
-   "fl": 0,
+   "sku": "1007-077-866",
+   "name": "Higgins 56.25 in. Black Tripod Floor Lamp With Round Base",
+   "retail": 30.29,
+   "reports": 3,
+   "states": 3,
+   "fl": 1,
    "lee": false,
    "fl_cities": "",
-   "last": "Yesterday",
+   "last": "2 days ago",
    "sources": [
-    "PennyCentral"
+    "PennyCentral",
+    "Penny Recon"
    ],
-   "age": 1,
+   "age": 2,
    "swfl": false,
-   "score": 120.0,
-   "img": "https://images.thdstatic.com/productImages/989bdf34-d53c-47f3-aa96-30a1d49d6f1a/svn/white-leviton-outlets-r02-t5635-0bw-64_400.jpg",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/1005617865"
+   "score": 121.3,
+   "img": "https://images.thdstatic.com/productImages/5d2131c7-0c02-4209-931d-48aa92a46c79/svn/black-hampton-bay-floor-lamps-24122-000-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1007077866"
   },
   {
    "sku": "1015-053-805",
@@ -1974,17 +1973,38 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 101.4,
    "img": "https://images.thdstatic.com/productImages/9083560b-1fb2-4b22-b019-e69228bf117c/svn/peak-aluminum-railing-deck-railing-systems-36951-64_400.jpg",
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/1010898517"
+  },
+  {
+   "sku": "1005-617-865",
+   "name": "15 Amp White Duplex Tamper-Resistant Outlets With 6 Amp USB Dual Type-C Power...",
+   "retail": 39.99,
+   "reports": 2,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "2 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 2,
+   "swfl": false,
+   "score": 96.0,
+   "img": "https://images.thdstatic.com/productImages/989bdf34-d53c-47f3-aa96-30a1d49d6f1a/svn/white-leviton-outlets-r02-t5635-0bw-64_400.jpg",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/1005617865"
   },
   {
    "sku": "1010-898-490",
@@ -1995,38 +2015,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 90.3,
    "img": "https://images.thdstatic.com/productImages/1b255da1-1e9e-454a-9328-bb3d4a0584c8/svn/peak-aluminum-railing-deck-railing-systems-36931-64_400.jpg",
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/1010898490"
-  },
-  {
-   "sku": "1001-541-893",
-   "name": "12.4 in. X 5.5 in. Large Porcelain Coated Heat Tent",
-   "retail": 24.98,
-   "reports": 3,
-   "states": 2,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 87.0,
-   "img": "https://images.thdstatic.com/productImages/943c7195-7aee-4afc-9dc8-9c5af9704cdd/svn/universal-flavorizer-bars-670-0002-64_400.jpg",
-   "zone": "Heating & Cooling",
-   "where": "Middle-back, HVAC aisles",
-   "url": "https://www.homedepot.com/s/1001541893"
   },
   {
    "sku": "1013-994-799",
@@ -2037,11 +2036,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 83.3,
    "img": "https://images.thdstatic.com/productImages/32437009-5459-485b-8951-6280bb6a3a54/svn/white-blink-doorbell-cameras-b0dgqvd8fg-64_400.jpg",
@@ -2058,11 +2057,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 82.9,
    "img": "https://images.thdstatic.com/productImages/5e87d486-d320-446b-b841-1a0f96bdf513/svn/red-milwaukee-garage-storage-hooks-48-22-8339-64_400.jpg",
@@ -2090,6 +2089,27 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1011950697"
+  },
+  {
+   "sku": "1001-541-893",
+   "name": "12.4 in. X 5.5 in. Large Porcelain Coated Heat Tent",
+   "retail": 24.98,
+   "reports": 3,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "2 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 2,
+   "swfl": false,
+   "score": 69.6,
+   "img": "https://images.thdstatic.com/productImages/943c7195-7aee-4afc-9dc8-9c5af9704cdd/svn/universal-flavorizer-bars-670-0002-64_400.jpg",
+   "zone": "Heating & Cooling",
+   "where": "Middle-back, HVAC aisles",
+   "url": "https://www.homedepot.com/s/1001541893"
   },
   {
    "sku": "1006-037-305",
@@ -2184,11 +2204,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 51.4,
    "img": "https://images.thdstatic.com/productImages/92bb07f1-1905-4c98-863e-490ee07d612e/svn/husky-work-lights-7902203011-64_400.jpg",
@@ -2227,11 +2247,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 49.2,
    "img": "https://images.thdstatic.com/productImages/c156bb41-851c-5eaf-9d7c-1783fb063edf/svn/energizer-aaa-batteries-e92sbp30h-64_400.jpg",
@@ -2290,11 +2310,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 43.6,
    "img": "https://images.thdstatic.com/productImages/d20a0d80-afcf-45c2-8200-6adb83766dbf/svn/bright-white-daltile-ceramic-tile-re15412modhd1p2-64_400.jpg",
@@ -2408,28 +2428,6 @@
    "url": "https://www.homedepot.com/s/1011585025"
   },
   {
-   "sku": "189-661",
-   "name": "8 ft. 6-Outlet Surge Protector, White",
-   "retail": 11.99,
-   "reports": 1,
-   "states": 1,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Orange Park",
-   "last": "3 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 3,
-   "swfl": false,
-   "score": 32.8,
-   "img": "https://images.thdstatic.com/productImages/fbc9363d-761d-4a72-b75c-ce85538869fd/svn/white-commercial-electric-surge-protectors-ylpt-43-64_400.jpg",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/189661"
-  },
-  {
    "sku": "1010-984-022",
    "name": "1/2 in. x 12 in. SHOCKWAVE Impact Duty Carbide Multi-Material Drill Bit",
    "retail": 20.47,
@@ -2501,11 +2499,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 28.3,
    "img": "https://images.thdstatic.com/productImages/24e4a129-26c4-4af2-8735-2a352bf887fe/svn/diablo-reciprocating-saw-blades-ds0909cgpap-64_400.jpg",
@@ -2522,17 +2520,39 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 28.3,
    "img": "https://images.thdstatic.com/productImages/32e2da6e-1299-4057-9d4d-83e4d746ffb8/svn/diablo-reciprocating-saw-blades-ds0906cwsap-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/1015665670"
+  },
+  {
+   "sku": "189-661",
+   "name": "8 ft. 6-Outlet Surge Protector, White",
+   "retail": 11.99,
+   "reports": 1,
+   "states": 1,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Orange Park",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 27.3,
+   "img": "https://images.thdstatic.com/productImages/fbc9363d-761d-4a72-b75c-ce85538869fd/svn/white-commercial-electric-surge-protectors-ylpt-43-64_400.jpg",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/189661"
   },
   {
    "sku": "766-881",
@@ -2543,12 +2563,12 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 25.9,
    "img": "https://images.thdstatic.com/productImages/9b54fd22-4a6d-46ab-a1cf-457f2272ac48/svn/mechanic-in-a-bottle-fuel-additives-2-004-1-64_400.jpg",
@@ -2599,25 +2619,25 @@
    "url": "https://www.homedepot.com/s/1003076275"
   },
   {
-   "sku": "1014-585-143",
-   "name": "13 in. 1 Multi Tool",
-   "retail": 9.19,
+   "sku": "871-381",
+   "name": "1-1/4 in. Platinum Closet Pole End Caps (2-Pack)",
+   "retail": 4.98,
    "reports": 1,
    "states": 1,
-   "fl": 0,
+   "fl": 1,
    "lee": false,
    "fl_cities": "",
-   "last": "7 days ago",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 7,
+   "age": 1,
    "swfl": false,
-   "score": 14.6,
-   "img": "https://images.thdstatic.com/productImages/4b36344c-e893-4242-bbfe-7e3c29a5f286/svn/multi-color-black-green-anvil-multi-tools-91837-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1014585143"
+   "score": 13.6,
+   "img": "https://images.thdstatic.com/productImages/c7d6ea6d-98b2-412a-bd10-91a280df29b9/svn/platinum-everbilt-closet-rods-eh-wsthdus-363-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/871381"
   },
   {
    "sku": "1006-710-224",
@@ -2628,11 +2648,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 13.4,
    "img": "https://images.thdstatic.com/productImages/b74023c2-962c-462b-9586-92ea2834aea5/svn/melnor-pulsating-sprinklers-15549hd-64_400.jpg",
@@ -2649,11 +2669,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 10.6,
    "img": "https://images.thdstatic.com/productImages/7c532f3e-dd53-448b-b362-e12665baebfc/svn/liberty-drawer-pulls-pn1053c-co-cp-64_400.jpg",
@@ -2670,17 +2690,38 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 9.5,
    "img": "https://images.thdstatic.com/productImages/7c6aa0f3-a085-4429-92e3-fd2371f3730a/svn/liberty-cabinet-knobs-p17020c-cz-cp-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1004682323"
+  },
+  {
+   "sku": "1014-585-143",
+   "name": "13 in. 1 Multi Tool",
+   "retail": 9.19,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "8 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 8.7,
+   "img": "https://images.thdstatic.com/productImages/4b36344c-e893-4242-bbfe-7e3c29a5f286/svn/multi-color-black-green-anvil-multi-tools-91837-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1014585143"
   },
   {
    "sku": "1010-494-291",
@@ -2796,11 +2837,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 0.0,
    "img": "",
@@ -2817,11 +2858,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 0.0,
    "img": "",
@@ -2838,38 +2879,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "3 days ago",
+   "last": "4 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 3,
+   "age": 4,
    "swfl": false,
    "score": 0.0,
    "img": "",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/340995"
-  },
-  {
-   "sku": "215-508",
-   "name": "SKU 215508",
-   "retail": 0.01,
-   "reports": 1,
-   "states": 1,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "7 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 0.0,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/215508"
   }
  ]
 }
