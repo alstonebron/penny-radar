@@ -133,7 +133,7 @@
    "pct": 87,
    "now": 0.3,
    "was": 2.44,
-   "stock": "467 in stock",
+   "stock": "469 in stock",
    "img": "https://images.thdstatic.com/productImages/fab4db3b-455d-4d9d-8713-9100ac4464c5/svn/mosquito-repellent-bracelets-gqasbd3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -147,7 +147,7 @@
    "pct": 87,
    "now": 0.3,
    "was": 2.44,
-   "stock": "354 in stock",
+   "stock": "338 in stock",
    "img": "https://images.thdstatic.com/productImages/fab4db3b-455d-4d9d-8713-9100ac4464c5/svn/mosquito-repellent-bracelets-gqasbd3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -427,7 +427,7 @@
    "pct": 80,
    "now": 9.6,
    "was": 47.97,
-   "stock": "4 in stock",
+   "stock": "3 in stock",
    "img": "https://images.thdstatic.com/productImages/b0d362d9-eca2-4fca-8bd7-b2700cd93069/svn/universal-security-instruments-smoke-detectors-usi-sm-rep-3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -939,10 +939,10 @@
    "url": "https://www.homedepot.com/s/1.5%20cu.%20ft.%201000-Watt%20Countertop%20Microwave%20with%20Air%20Fry%20and%20Convection%20in%20Stainl"
   }
  ],
- "updated": "Dec 04, 02:45 AM ET",
+ "updated": "Dec 04, 11:52 AM ET",
  "status": {
   "PennyCentral": 56,
-  "Penny Recon": 62,
+  "Penny Recon": 64,
   "Penny Pinchin' Mom": 15,
   "Clearance Fort Myers": 22,
   "Clearance Cape Coral": 21,
@@ -972,6 +972,28 @@
    "url": "https://www.homedepot.com/s/1008626687"
   },
   {
+   "sku": "1004-823-256",
+   "name": "Profile 27.9 cu. ft. Smart 4-Door French Door Refrigerator with Door-in-Door in Fingerprint resistant, stainless Steel",
+   "retail": 3399.0,
+   "reports": 6,
+   "states": 5,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Hialeah",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 21987.3,
+   "img": "https://images.thdstatic.com/productImages/97a9204b-73c9-4732-b50b-54750fa23dea/svn/fingerprint-resistant-stainless-steel-ge-french-door-refrigerators-pvd28bynfs-64_400.jpg",
+   "zone": "Paint",
+   "where": "Front or side of store, paint desk area",
+   "url": "https://www.homedepot.com/s/1004823256"
+  },
+  {
    "sku": "1009-074-829",
    "name": "ONE+ HP 18V Brushless Bagless Cordless Pet Mesh Filter Stick Vacuum Cleaner (Tool Only)",
    "retail": 199.0,
@@ -998,20 +1020,20 @@
    "sku": "215-583",
    "name": "12 inch Rough In Two-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
    "retail": 99.0,
-   "reports": 247,
+   "reports": 249,
    "states": 39,
-   "fl": 20,
+   "fl": 21,
    "lee": false,
    "fl_cities": "Clearwater, Riverview, Miami, Naples",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": true,
-   "score": 5540.9,
+   "score": 5548.9,
    "img": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
@@ -1021,7 +1043,7 @@
    "sku": "168-674",
    "name": "800 lb. Capacity D-Handle Hand Truck",
    "retail": 79.0,
-   "reports": 130,
+   "reports": 131,
    "states": 29,
    "fl": 6,
    "lee": true,
@@ -1034,7 +1056,7 @@
    ],
    "age": 0,
    "swfl": true,
-   "score": 4460.8,
+   "score": 4467.6,
    "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
@@ -1070,11 +1092,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 1784.6,
    "img": "",
@@ -1135,38 +1157,17 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 1481.4,
    "img": "",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/1004372760"
-  },
-  {
-   "sku": "1006-104-733",
-   "name": "Floodlight Cam Wired Pro - Smart Security Video Camera with 2-LED Lights, Dual Band Wi-Fi, 3D Motion Detection, White",
-   "retail": 229.99,
-   "reports": 11,
-   "states": 7,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Lakeland",
-   "last": "7 days ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 1106.4,
-   "img": "",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1006104733"
   },
   {
    "sku": "1010-073-922",
@@ -1307,11 +1308,11 @@
    "fl": 6,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 785.3,
    "img": "",
@@ -1340,6 +1341,27 @@
    "zone": "Building Materials / Flooring",
    "where": "Back of store, flooring and lumber",
    "url": "https://www.homedepot.com/s/1014175343"
+  },
+  {
+   "sku": "1006-104-733",
+   "name": "Floodlight Cam Wired Pro - Smart Security Video Camera with 2-LED Lights, Dual Band Wi-Fi, 3D Motion Detection, White",
+   "retail": 229.99,
+   "reports": 11,
+   "states": 7,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Lakeland",
+   "last": "8 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 663.8,
+   "img": "",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1006104733"
   },
   {
    "sku": "1008-056-500",
@@ -1403,27 +1425,6 @@
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/1003565875"
-  },
-  {
-   "sku": "1011-853-170",
-   "name": "Craye 30 in. Freestanding Bath Vanity Cabinet without Top in Matte Black",
-   "retail": 399.0,
-   "reports": 2,
-   "states": 2,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "3 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 21,
-   "swfl": false,
-   "score": 478.8,
-   "img": "",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1011853170"
   },
   {
    "sku": "1001-263-564",
@@ -1493,19 +1494,19 @@
    "sku": "277-533",
    "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
    "retail": 34.98,
-   "reports": 29,
+   "reports": 30,
    "states": 12,
    "fl": 2,
    "lee": false,
    "fl_cities": "Palatka",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 422.4,
+   "score": 426.3,
    "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
@@ -1531,6 +1532,29 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1004869199"
+  },
+  {
+   "sku": "1012-388-248",
+   "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
+   "retail": 19.88,
+   "reports": 132,
+   "states": 29,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Panama City",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 410.9,
+   "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1012388248"
   },
   {
    "sku": "1010-362-919",
@@ -1724,29 +1748,6 @@
    "url": "https://www.homedepot.com/s/1003821834"
   },
   {
-   "sku": "1012-388-248",
-   "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
-   "retail": 19.88,
-   "reports": 131,
-   "states": 29,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Panama City",
-   "last": "5 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 5,
-   "swfl": false,
-   "score": 273.5,
-   "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1012388248"
-  },
-  {
    "sku": "1004-296-682",
    "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
    "retail": 39.99,
@@ -1768,6 +1769,27 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1004296682"
+  },
+  {
+   "sku": "1011-853-170",
+   "name": "Craye 30 in. Freestanding Bath Vanity Cabinet without Top in Matte Black",
+   "retail": 399.0,
+   "reports": 2,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 weeks ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 28,
+   "swfl": false,
+   "score": 239.4,
+   "img": "",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1011853170"
   },
   {
    "sku": "1008-778-891",
@@ -1821,11 +1843,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 190.8,
    "img": "",
@@ -1876,6 +1898,28 @@
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/1015277793"
+  },
+  {
+   "sku": "633-453",
+   "name": "#6 X 1 in. Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. Box)",
+   "retail": 37.97,
+   "reports": 2,
+   "states": 2,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Orange Park",
+   "last": "Yesterday",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 1,
+   "swfl": false,
+   "score": 163.7,
+   "img": "https://images.thdstatic.com/productImages/34d56bcf-82c3-4854-9129-1d6855e6d0c6/svn/grabber-drywall-screws-23455-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/633453"
   },
   {
    "sku": "1013-045-587",
@@ -1929,38 +1973,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 135.0,
    "img": "",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/564184"
-  },
-  {
-   "sku": "633-453",
-   "name": "#6 X 1 in. Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. Box)",
-   "retail": 37.97,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 131.0,
-   "img": "https://images.thdstatic.com/productImages/34d56bcf-82c3-4854-9129-1d6855e6d0c6/svn/grabber-drywall-screws-23455-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/633453"
   },
   {
    "sku": "155180",
@@ -1971,12 +1994,12 @@
    "fl": 7,
    "lee": false,
    "fl_cities": "Orange Park, St. Augustine, Jacksonville, Palatka",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 114.2,
    "img": "",
@@ -2027,6 +2050,27 @@
    "url": "https://www.homedepot.com/s/1010096155"
   },
   {
+   "sku": "1013-121-020",
+   "name": "9 in. 8 TPI Steel Demon AMPED Carbide Reciprocating Saw Blade For Thick Metal...",
+   "retail": 19.88,
+   "reports": 8,
+   "states": 7,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 99.1,
+   "img": "https://images.thdstatic.com/productImages/3862962f-c0f5-4b97-a74a-536d9dc281f1/svn/diablo-reciprocating-saw-blades-ds0908cfap-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1013121020"
+  },
+  {
    "sku": "1010-028-537",
    "name": "4000 sq. Ft. Poly Base Oscillating Sprinkler",
    "retail": 17.82,
@@ -2046,27 +2090,6 @@
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1010028537"
-  },
-  {
-   "sku": "1013-121-020",
-   "name": "9 in. 8 TPI Steel Demon AMPED Carbide Reciprocating Saw Blade For Thick Metal...",
-   "retail": 19.88,
-   "reports": 7,
-   "states": 6,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Today",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 94.5,
-   "img": "https://images.thdstatic.com/productImages/3862962f-c0f5-4b97-a74a-536d9dc281f1/svn/diablo-reciprocating-saw-blades-ds0908cfap-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1013121020"
   },
   {
    "sku": "342574",
@@ -2161,11 +2184,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 70.3,
    "img": "",
@@ -2203,11 +2226,11 @@
    "fl": 1,
    "lee": true,
    "fl_cities": "Fort Myers",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": true,
    "score": 63.5,
    "img": "",
@@ -2617,27 +2640,6 @@
    "url": "https://www.homedepot.com/s/1004714544"
   },
   {
-   "sku": "189661",
-   "name": "8 ft. 6-Outlet Surge Protector, White",
-   "retail": 11.99,
-   "reports": 1,
-   "states": 1,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Orange Park",
-   "last": "7 days ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 21.9,
-   "img": "",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/189661"
-  },
-  {
    "sku": "1011-107-956",
    "name": "40 in. x 40 in. Fire Blanket",
    "retail": 14.27,
@@ -2699,6 +2701,27 @@
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1012488992"
+  },
+  {
+   "sku": "189661",
+   "name": "8 ft. 6-Outlet Surge Protector, White",
+   "retail": 11.99,
+   "reports": 1,
+   "states": 1,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Orange Park",
+   "last": "8 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 13.1,
+   "img": "",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/189661"
   },
   {
    "sku": "745-928",
@@ -2773,11 +2796,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 9.6,
    "img": "",
@@ -2931,27 +2954,6 @@
    "zone": "Paint",
    "where": "Front or side of store, paint desk area",
    "url": "https://www.homedepot.com/s/1007607449"
-  },
-  {
-   "sku": "1004-823-256",
-   "name": "Profile 27.9 Cu. Ft. Smart 4-Door French Door Refrigerator With Door-In-Door...",
-   "retail": 0.01,
-   "reports": 4,
-   "states": 4,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 0.0,
-   "img": "https://images.thdstatic.com/productImages/97a9204b-73c9-4732-b50b-54750fa23dea/svn/fingerprint-resistant-stainless-steel-ge-french-door-refrigerators-pvd28bynfs-64_400.jpg",
-   "zone": "Building Materials / Flooring",
-   "where": "Back of store, flooring and lumber",
-   "url": "https://www.homedepot.com/s/1004823256"
   },
   {
    "sku": "174-168",
