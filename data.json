@@ -105,7 +105,7 @@
    "pct": 88,
    "now": 2.49,
    "was": 20.97,
-   "stock": "11 in stock",
+   "stock": "16 in stock",
    "img": "https://images.thdstatic.com/productImages/c1a16ddb-9299-44c2-863b-1092237885b4/svn/dewalt-cordless-hedge-trimmers-dczht800-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -133,7 +133,7 @@
    "pct": 87,
    "now": 0.3,
    "was": 2.44,
-   "stock": "467 in stock",
+   "stock": "454 in stock",
    "img": "https://images.thdstatic.com/productImages/fab4db3b-455d-4d9d-8713-9100ac4464c5/svn/mosquito-repellent-bracelets-gqasbd3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -147,7 +147,7 @@
    "pct": 87,
    "now": 0.3,
    "was": 2.44,
-   "stock": "354 in stock",
+   "stock": "302 in stock",
    "img": "https://images.thdstatic.com/productImages/fab4db3b-455d-4d9d-8713-9100ac4464c5/svn/mosquito-repellent-bracelets-gqasbd3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -167,20 +167,6 @@
    "where": "Ask a Home Depot associate or check the app aisle number",
    "lee": false,
    "url": "https://www.homedepot.com/s/Mosquito%20Repellent%20Band%20%283-Pack%29%20Assorted"
-  },
-  {
-   "city": "Fort Myers",
-   "brand": "HARDWOOD REFLECTIONS",
-   "name": "36 in. W x 10 in. D Unfinished Natural Birch Floating Decorative Wall Shelf",
-   "pct": 85,
-   "now": 12.08,
-   "was": 80.48,
-   "stock": "",
-   "img": "https://images.thdstatic.com/productImages/05c6b239-c231-462a-863e-4380c3decb18/svn/unfinished-birch-hardwood-reflections-decorative-wall-shelves-hd1510birpr-36-64_400.jpg",
-   "zone": "Storage / Organization",
-   "where": "Middle of store, storage aisles",
-   "lee": true,
-   "url": "https://www.homedepot.com/s/36%20in.%20W%20x%2010%20in.%20D%20Unfinished%20Natural%20Birch%20Floating%20Decorative%20Wall%20Shelf"
   },
   {
    "city": "Naples",
@@ -380,20 +366,6 @@
   },
   {
    "city": "Fort Myers",
-   "brand": "Kidde",
-   "name": "AA Battery-Powered Smoke and Carbon Monoxide Detector, 30CUDR",
-   "pct": 80,
-   "now": 9.99,
-   "was": 49.97,
-   "stock": "46 in stock",
-   "img": "https://images.thdstatic.com/productImages/ba4c5036-10b5-4ad8-924a-c5d867f047cb/svn/kidde-smoke-and-carbon-monoxide-detectors-21031502-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "lee": true,
-   "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Smoke%20and%20Carbon%20Monoxide%20Detector%2C%2030CUDR"
-  },
-  {
-   "city": "Fort Myers",
    "brand": "Universal Security Instruments",
    "name": "3-Year Replaceable Battery Combination Smoke and Carbon Monoxide Detector with Voice Alarm and LED Warning Light",
    "pct": 80,
@@ -407,13 +379,27 @@
    "url": "https://www.homedepot.com/s/3-Year%20Replaceable%20Battery%20Combination%20Smoke%20and%20Carbon%20Monoxide%20Detector%20with%20V"
   },
   {
+   "city": "Fort Myers",
+   "brand": "Kidde",
+   "name": "AA Battery-Powered Smoke and Carbon Monoxide Detector, 30CUDR",
+   "pct": 80,
+   "now": 9.99,
+   "was": 49.97,
+   "stock": "46 in stock",
+   "img": "https://images.thdstatic.com/productImages/ba4c5036-10b5-4ad8-924a-c5d867f047cb/svn/kidde-smoke-and-carbon-monoxide-detectors-21031502-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "lee": true,
+   "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Smoke%20and%20Carbon%20Monoxide%20Detector%2C%2030CUDR"
+  },
+  {
    "city": "Cape Coral",
    "brand": "Kidde",
    "name": "AA Battery-Powered Smoke and Carbon Monoxide Detector, 30CUDR",
    "pct": 80,
    "now": 9.99,
    "was": 49.97,
-   "stock": "77 in stock",
+   "stock": "57 in stock",
    "img": "https://images.thdstatic.com/productImages/ba4c5036-10b5-4ad8-924a-c5d867f047cb/svn/kidde-smoke-and-carbon-monoxide-detectors-21031502-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -427,7 +413,7 @@
    "pct": 80,
    "now": 9.6,
    "was": 47.97,
-   "stock": "4 in stock",
+   "stock": "3 in stock",
    "img": "https://images.thdstatic.com/productImages/b0d362d9-eca2-4fca-8bd7-b2700cd93069/svn/universal-security-instruments-smoke-detectors-usi-sm-rep-3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -447,6 +433,20 @@
    "where": "Ask a Home Depot associate or check the app aisle number",
    "lee": true,
    "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Smoke%20Detector%2C%2020SDR"
+  },
+  {
+   "city": "Fort Myers",
+   "brand": "Kidde",
+   "name": "AA Battery-Powered Compact Smoke Detector, 10SDR",
+   "pct": 80,
+   "now": 3.79,
+   "was": 18.97,
+   "stock": "323 in stock",
+   "img": "https://images.thdstatic.com/productImages/b36fd61f-560b-4370-9390-60f7c0d93ce7/svn/kidde-smoke-detectors-21031428-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "lee": true,
+   "url": "https://www.homedepot.com/s/AA%20Battery-Powered%20Compact%20Smoke%20Detector%2C%2010SDR"
   },
   {
    "city": "Cape Coral",
@@ -469,7 +469,7 @@
    "pct": 80,
    "now": 3.5,
    "was": 17.97,
-   "stock": "32 in stock",
+   "stock": "30 in stock",
    "img": "https://images.thdstatic.com/productImages/4d63c410-e460-4bcb-bd0c-5a2a849af4e3/svn/universal-security-instruments-smoke-detectors-usi-sm-rep-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -701,6 +701,20 @@
    "url": "https://www.homedepot.com/s/3.3%20ft.%20LED%20Smart%20Gradient%20Color%20Changing%20Strip%20Light%20Extension%20with%20Bluetooth%20%28"
   },
   {
+   "city": "Naples",
+   "brand": "Philips Hue",
+   "name": "6.6 ft. LED Smart Gradient Color Changing Strip Light Base Kit with Bluetooth (1-Pack)",
+   "pct": 64,
+   "now": 68.21,
+   "was": 189.99,
+   "stock": "3 in stock",
+   "img": "https://images.thdstatic.com/productImages/674343cc-4101-4982-ab32-3069e57305f5/svn/philips-hue-led-strip-lights-570556-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "lee": false,
+   "url": "https://www.homedepot.com/s/6.6%20ft.%20LED%20Smart%20Gradient%20Color%20Changing%20Strip%20Light%20Base%20Kit%20with%20Bluetooth%20%281"
+  },
+  {
    "city": "Fort Myers",
    "brand": "Hampton Bay",
    "name": "9 ft. Aluminum Market Crank and Auto-Tilt Patio Umbrella in Morning Glory Blue with Fringe Trim",
@@ -768,20 +782,6 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "lee": true,
-   "url": "https://www.homedepot.com/s/6.6%20ft.%20LED%20Smart%20Gradient%20Color%20Changing%20Strip%20Light%20Base%20Kit%20with%20Bluetooth%20%281"
-  },
-  {
-   "city": "Naples",
-   "brand": "Philips Hue",
-   "name": "6.6 ft. LED Smart Gradient Color Changing Strip Light Base Kit with Bluetooth (1-Pack)",
-   "pct": 52,
-   "now": 90.95,
-   "was": 189.99,
-   "stock": "3 in stock",
-   "img": "https://images.thdstatic.com/productImages/674343cc-4101-4982-ab32-3069e57305f5/svn/philips-hue-led-strip-lights-570556-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "lee": false,
    "url": "https://www.homedepot.com/s/6.6%20ft.%20LED%20Smart%20Gradient%20Color%20Changing%20Strip%20Light%20Base%20Kit%20with%20Bluetooth%20%281"
   },
   {
@@ -937,14 +937,28 @@
    "where": "Front or side of store, paint desk area",
    "lee": false,
    "url": "https://www.homedepot.com/s/1.5%20cu.%20ft.%201000-Watt%20Countertop%20Microwave%20with%20Air%20Fry%20and%20Convection%20in%20Stainl"
+  },
+  {
+   "city": "Fort Myers",
+   "brand": "Scotts",
+   "name": "Scott's 16 in. Manual Walk Behind Push Reel Lawn Mower",
+   "pct": 50,
+   "now": 64.5,
+   "was": 129.0,
+   "stock": "10 in stock",
+   "img": "https://images.thdstatic.com/productImages/e2fa2a67-daa5-49d6-857a-b3a646f9a095/svn/scotts-reel-lawn-mowers-415-16s-64_400.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "lee": true,
+   "url": "https://www.homedepot.com/s/Scott%27s%2016%20in.%20Manual%20Walk%20Behind%20Push%20Reel%20Lawn%20Mower"
   }
  ],
- "updated": "Dec 05, 02:26 AM ET",
+ "updated": "Dec 05, 12:02 PM ET",
  "status": {
   "PennyCentral": 56,
-  "Penny Recon": 64,
+  "Penny Recon": 62,
   "Penny Pinchin' Mom": 29,
-  "Clearance Fort Myers": 22,
+  "Clearance Fort Myers": 23,
   "Clearance Cape Coral": 21,
   "Clearance Naples": 24
  },
@@ -953,19 +967,19 @@
    "sku": "1008-626-687",
    "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
    "retail": 3836.99,
-   "reports": 30,
+   "reports": 32,
    "states": 15,
-   "fl": 7,
+   "fl": 8,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "3 days ago",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 3,
+   "age": 0,
    "swfl": false,
-   "score": 58993.7,
+   "score": 80522.2,
    "img": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
@@ -979,7 +993,7 @@
    "states": 8,
    "fl": 2,
    "lee": false,
-   "fl_cities": "Hialeah",
+   "fl_cities": "Hialeah, Tampa",
    "last": "Today",
    "sources": [
     "PennyCentral",
@@ -1130,27 +1144,6 @@
    "url": "https://www.homedepot.com/s/1007473601"
   },
   {
-   "sku": "1013-220-221",
-   "name": "2 in. Cordless 0\u00b0 Straight Nail Coil Siding and Fencing Nailer",
-   "retail": 489.0,
-   "reports": 5,
-   "states": 3,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Clermont",
-   "last": "7 days ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 1784.6,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1013220221"
-  },
-  {
    "sku": "1004-482-542",
    "name": "28 In.-48 in. Single Curtain Rod In Brushed Nickel With Square Finial",
    "retail": 800.99,
@@ -1180,11 +1173,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 1481.4,
    "img": "",
@@ -1238,6 +1231,27 @@
    "url": "https://www.homedepot.com/s/1001514599"
   },
   {
+   "sku": "1013-220-221",
+   "name": "2 in. Cordless 0\u00b0 Straight Nail Coil Siding and Fencing Nailer",
+   "retail": 489.0,
+   "reports": 5,
+   "states": 3,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Clermont",
+   "last": "8 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 1070.8,
+   "img": "",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1013220221"
+  },
+  {
    "sku": "1006-374-596",
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
    "retail": 69.97,
@@ -1246,12 +1260,12 @@
    "fl": 6,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 981.6,
    "img": "",
@@ -1312,11 +1326,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Lakeland",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 663.8,
    "img": "",
@@ -1346,27 +1360,6 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1006423739"
-  },
-  {
-   "sku": "1008-056-500",
-   "name": "Bannister 37 in. W x 19 in. D x 35 in. H Single Sink Bath Vanity in Pearl Gray with White Cultured Marble Top",
-   "retail": 429.0,
-   "reports": 3,
-   "states": 3,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "3 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 21,
-   "swfl": false,
-   "score": 597.7,
-   "img": "",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1008056500"
   },
   {
    "sku": "1005-143-506",
@@ -1671,27 +1664,6 @@
    "url": "https://www.homedepot.com/s/485194"
   },
   {
-   "sku": "1014-119-123",
-   "name": "UltraBrite Hex Lights 16Pack 16.5 in./1.45ft Integrated LED Strip Light Fixture White Dimmable 16000LM 5000K Wall Remote",
-   "retail": 99.75,
-   "reports": 45,
-   "states": 17,
-   "fl": 4,
-   "lee": false,
-   "fl_cities": "Hollywood, Punta Gorda",
-   "last": "4 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 28,
-   "swfl": true,
-   "score": 332.4,
-   "img": "",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1014119123"
-  },
-  {
    "sku": "1010-362-919",
    "name": "20-32 AWG Low Voltage Wire Stripper/Cutter With Dipped Grip",
    "retail": 21.97,
@@ -1734,6 +1706,27 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1003821834"
+  },
+  {
+   "sku": "1008-056-500",
+   "name": "Bannister 37 in. W x 19 in. D x 35 in. H Single Sink Bath Vanity in Pearl Gray with White Cultured Marble Top",
+   "retail": 429.0,
+   "reports": 3,
+   "states": 3,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 weeks ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 28,
+   "swfl": false,
+   "score": 298.8,
+   "img": "",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1008056500"
   },
   {
    "sku": "1008-778-891",
@@ -1824,27 +1817,6 @@
    "url": "https://www.homedepot.com/s/1011853170"
   },
   {
-   "sku": "1008-631-746",
-   "name": "800 lbs. Capacity 2-in-1 Convertible Hand Truck",
-   "retail": 159.98,
-   "reports": 8,
-   "states": 5,
-   "fl": 3,
-   "lee": false,
-   "fl_cities": "Ocala",
-   "last": "4 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 28,
-   "swfl": false,
-   "score": 231.2,
-   "img": "",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1008631746"
-  },
-  {
    "sku": "1004-153-623",
    "name": "TRINITY Black Anthracite 5-Tier Steel Wire Shelving Unit (48 in. W x 72 in. H x 18 in. D)",
    "retail": 159.0,
@@ -1853,11 +1825,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "13 days ago",
+   "last": "2 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 13,
+   "age": 14,
    "swfl": false,
    "score": 190.8,
    "img": "",
@@ -1984,11 +1956,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 135.0,
    "img": "",
@@ -2092,11 +2064,11 @@
    "fl": 7,
    "lee": false,
    "fl_cities": "Orange Park, St. Augustine, Jacksonville, Palatka",
-   "last": "11 days ago",
+   "last": "12 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 11,
+   "age": 12,
    "swfl": false,
    "score": 91.3,
    "img": "",
@@ -2197,11 +2169,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 70.3,
    "img": "",
@@ -2252,27 +2224,6 @@
    "url": "https://www.homedepot.com/s/1012951109"
   },
   {
-   "sku": "1006-544-256",
-   "name": "Crystal Bianco 32 in. x 32 in. Polished Porcelain Stone Look Floor and Wall Tile (21.33 sq. ft./Case)",
-   "retail": 63.76,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "3 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 21,
-   "swfl": false,
-   "score": 60.6,
-   "img": "",
-   "zone": "Building Materials / Flooring",
-   "where": "Back of store, flooring and lumber",
-   "url": "https://www.homedepot.com/s/1006544256"
-  },
-  {
    "sku": "1015-399-905",
    "name": "Black Cut Level 1 Nitrile Dipped Gloves-L",
    "retail": 24.88,
@@ -2281,11 +2232,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Tampa, Melbourne",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 54.5,
    "img": "",
@@ -2346,11 +2297,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Melbourne",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 44.4,
    "img": "",
@@ -2570,27 +2521,6 @@
    "url": "https://www.homedepot.com/s/1011585025"
   },
   {
-   "sku": "1010-984-022",
-   "name": "1/2 in. x 12 in. SHOCKWAVE Impact Duty Carbide Multi-Material Drill Bit",
-   "retail": 20.47,
-   "reports": 3,
-   "states": 3,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Tampa",
-   "last": "3 weeks ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 21,
-   "swfl": false,
-   "score": 32.8,
-   "img": "",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1010984022"
-  },
-  {
    "sku": "1010-861-870",
    "name": "Gorilla Floor Protection Gorilla Outdoor Clear Sleeve Rect Small Pads",
    "retail": 8.4,
@@ -2635,6 +2565,27 @@
    "url": "https://www.homedepot.com/s/1009951214"
   },
   {
+   "sku": "1006-544-256",
+   "name": "Crystal Bianco 32 in. x 32 in. Polished Porcelain Stone Look Floor and Wall Tile (21.33 sq. ft./Case)",
+   "retail": 63.76,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 weeks ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 28,
+   "swfl": false,
+   "score": 30.3,
+   "img": "",
+   "zone": "Building Materials / Flooring",
+   "where": "Back of store, flooring and lumber",
+   "url": "https://www.homedepot.com/s/1006544256"
+  },
+  {
    "sku": "1010-861-874",
    "name": "Gorilla Outdoor Wrought Iron Caps Berber",
    "retail": 8.48,
@@ -2676,6 +2627,27 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1009458770"
+  },
+  {
+   "sku": "1010-984-022",
+   "name": "1/2 in. x 12 in. SHOCKWAVE Impact Duty Carbide Multi-Material Drill Bit",
+   "retail": 20.47,
+   "reports": 3,
+   "states": 3,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Tampa",
+   "last": "4 weeks ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 28,
+   "swfl": false,
+   "score": 16.4,
+   "img": "",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1010984022"
   },
   {
    "sku": "1011-107-956",
@@ -2728,11 +2700,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "8 days ago",
+   "last": "9 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 8,
+   "age": 9,
    "swfl": false,
    "score": 13.1,
    "img": "",
@@ -2813,11 +2785,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 9.6,
    "img": "",
@@ -2855,11 +2827,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Middleburg",
-   "last": "4 weeks ago",
+   "last": "5 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 28,
+   "age": 35,
    "swfl": false,
    "score": 8.3,
    "img": "",
@@ -2897,11 +2869,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Leesburg",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 3.1,
    "img": "",
