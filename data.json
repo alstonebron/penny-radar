@@ -7,7 +7,7 @@
    "pct": 95,
    "now": 2.49,
    "was": 49.97,
-   "stock": "10 in stock",
+   "stock": "9 in stock",
    "img": "https://images.thdstatic.com/productImages/1a095313-e838-4d81-9eca-977e6d8ae458/svn/ryobi-pressure-washer-accessories-ry3112sb-64_400.jpg",
    "zone": "Paint",
    "where": "Front or side of store, paint desk area",
@@ -63,7 +63,7 @@
    "pct": 89,
    "now": 0.3,
    "was": 2.98,
-   "stock": "137 in stock",
+   "stock": "87 in stock",
    "img": "https://images.thdstatic.com/productImages/111dcd8c-80ee-4ea1-a128-14af88f08a17/svn/greystone-pavestone-concrete-pavers-91134-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -161,7 +161,7 @@
    "pct": 87,
    "now": 0.3,
    "was": 2.44,
-   "stock": "439 in stock",
+   "stock": "415 in stock",
    "img": "https://images.thdstatic.com/productImages/fab4db3b-455d-4d9d-8713-9100ac4464c5/svn/mosquito-repellent-bracelets-gqasbd3-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -195,6 +195,20 @@
    "where": "Ask a Home Depot associate or check the app aisle number",
    "lee": false,
    "url": "https://www.homedepot.com/s/1/8%20in.%20Zinc-Plated%20Steel%20Peghook%20Assortment%20Kit%20%2847-Piece%29"
+  },
+  {
+   "city": "Cape Coral",
+   "brand": "SAKRETE",
+   "name": "40 lb. White Type S Mortar/Stucco Mix",
+   "pct": 85,
+   "now": 1.89,
+   "was": 12.57,
+   "stock": "",
+   "img": "https://images.thdstatic.com/productImages/0e288cfb-3b84-42ee-b7cd-6136e23dae2d/svn/sakrete-mortar-mix-65300043-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "lee": true,
+   "url": "https://www.homedepot.com/s/40%20lb.%20White%20Type%20S%20Mortar/Stucco%20Mix"
   },
   {
    "city": "Fort Myers",
@@ -287,7 +301,7 @@
    "pct": 84,
    "now": 2.24,
    "was": 14.88,
-   "stock": "62 in stock",
+   "stock": "60 in stock",
    "img": "https://images.thdstatic.com/productImages/d3fb6e89-4dcd-4941-984e-e2530584c938/svn/black-door-mats-60115309624x36-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -337,6 +351,20 @@
    "url": "https://www.homedepot.com/s/20%20in.%203-Light%20Matte%20Black%20Semi-Flush%20Mount%20with%20Painted%20Gold%20Interior%20Metal%20Sha"
   },
   {
+   "city": "Naples",
+   "brand": "DSI LIGHTING",
+   "name": "20 in. 3-Light Matte Black Semi-Flush Mount with Painted Gold Interior Metal Shades",
+   "pct": 82,
+   "now": 17.08,
+   "was": 95.71,
+   "stock": "",
+   "img": "https://images.thdstatic.com/productImages/030c8585-ae9c-4153-9079-197a17f94fdd/svn/matte-black-dsi-lighting-flush-mount-ceiling-lights-dshd36891a-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "lee": false,
+   "url": "https://www.homedepot.com/s/20%20in.%203-Light%20Matte%20Black%20Semi-Flush%20Mount%20with%20Painted%20Gold%20Interior%20Metal%20Sha"
+  },
+  {
    "city": "Fort Myers",
    "brand": "Phifer",
    "name": "72 in. x 100 ft. Charcoal Fiberglass Screen 18 x 14 Mesh",
@@ -349,20 +377,6 @@
    "where": "Ask a Home Depot associate or check the app aisle number",
    "lee": true,
    "url": "https://www.homedepot.com/s/72%20in.%20x%20100%20ft.%20Charcoal%20Fiberglass%20Screen%2018%20x%2014%20Mesh"
-  },
-  {
-   "city": "Naples",
-   "brand": "Kamado Joe",
-   "name": "Classic Joe 18 in. Charcoal Grill Cover in Black",
-   "pct": 80,
-   "now": 20.0,
-   "was": 99.99,
-   "stock": "8 in stock",
-   "img": "https://images.thdstatic.com/productImages/e85c737b-1acb-4c5a-b09a-09b1233b5881/svn/kamado-joe-grill-covers-kj-gc23bwfs-64_400.jpg",
-   "zone": "Outdoor / Garden",
-   "where": "Garden center or outdoor living, usually outside or at the front",
-   "lee": false,
-   "url": "https://www.homedepot.com/s/Classic%20Joe%2018%20in.%20Charcoal%20Grill%20Cover%20in%20Black"
   },
   {
    "city": "Fort Myers",
@@ -519,20 +533,6 @@
    "url": "https://www.homedepot.com/s/36%20Peat%20PelletSeed%20Starter%20Kit%20with%20SUPERthrive"
   },
   {
-   "city": "Cape Coral",
-   "brand": "OFF!",
-   "name": "Active Insect Repellent I, Sweat Resistant Mosquito Spray with DEET, 6 oz.",
-   "pct": 77,
-   "now": 1.99,
-   "was": 8.88,
-   "stock": "88 in stock",
-   "img": "https://images.thdstatic.com/productImages/78fc319e-8ff2-448a-bf58-6450df8d83b1/svn/off-bug-spray-scj415442-64_400.jpg",
-   "zone": "Paint",
-   "where": "Front or side of store, paint desk area",
-   "lee": true,
-   "url": "https://www.homedepot.com/s/Active%20Insect%20Repellent%20I%2C%20Sweat%20Resistant%20Mosquito%20Spray%20with%20DEET%2C%206%20oz."
-  },
-  {
    "city": "Naples",
    "brand": "Andersen",
    "name": "3000 Series 32 in. x 80 in. White Right-Hand Full View Interchangeable Aluminum Storm Door",
@@ -604,17 +604,17 @@
   },
   {
    "city": "Naples",
-   "brand": "DEWALT",
-   "name": "15 Amp Corded 12 in. Double Bevel Sliding Compound Miter Saw, Blade Wrench and Material Clamp",
-   "pct": 69,
-   "now": 199.5,
-   "was": 647.87,
-   "stock": "1 left",
-   "img": "https://images.thdstatic.com/productImages/fd12651a-dc98-47c4-a9a5-63405d43c8a3/svn/dewalt-miter-saws-dws779-64_400.jpg",
+   "brand": "DSI LIGHTING",
+   "name": "14 in. 3-Light Matte Black Semi-Flush Mount with Faux Concrete Metal Shade and No Bulbs Included",
+   "pct": 73,
+   "now": 26.24,
+   "was": 99.97,
+   "stock": "2 in stock",
+   "img": "https://images.thdstatic.com/productImages/af58c102-4e04-4464-877d-ffe8f1ed7606/svn/matte-black-dsi-lighting-flush-mount-ceiling-lights-dshd35249d-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "lee": false,
-   "url": "https://www.homedepot.com/s/15%20Amp%20Corded%2012%20in.%20Double%20Bevel%20Sliding%20Compound%20Miter%20Saw%2C%20Blade%20Wrench%20and%20M"
+   "url": "https://www.homedepot.com/s/14%20in.%203-Light%20Matte%20Black%20Semi-Flush%20Mount%20with%20Faux%20Concrete%20Metal%20Shade%20and%20N"
   },
   {
    "city": "Naples",
@@ -629,6 +629,20 @@
    "where": "Back of store, flooring and lumber",
    "lee": false,
    "url": "https://www.homedepot.com/s/56V%20High-Capacity%205.0Ah%20Lithium-Ion%20Battery%20with%20eCM%20Battery%20Management%20Technolo"
+  },
+  {
+   "city": "Naples",
+   "brand": "DEWALT",
+   "name": "15 Amp Corded 12 in. Double Bevel Sliding Compound Miter Saw, Blade Wrench and Material Clamp",
+   "pct": 68,
+   "now": 199.5,
+   "was": 629.0,
+   "stock": "1 left",
+   "img": "https://images.thdstatic.com/productImages/fd12651a-dc98-47c4-a9a5-63405d43c8a3/svn/dewalt-miter-saws-dws779-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "lee": false,
+   "url": "https://www.homedepot.com/s/15%20Amp%20Corded%2012%20in.%20Double%20Bevel%20Sliding%20Compound%20Miter%20Saw%2C%20Blade%20Wrench%20and%20M"
   },
   {
    "city": "Fort Myers",
@@ -665,7 +679,7 @@
    "pct": 66,
    "now": 89.5,
    "was": 269.0,
-   "stock": "9 in stock",
+   "stock": "8 in stock",
    "img": "https://images.thdstatic.com/productImages/d2bfad3d-8a46-4e5c-b8ea-7f959b39865c/svn/dewalt-power-tool-batteries-dcb2104-2-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -679,7 +693,7 @@
    "pct": 65,
    "now": 43.05,
    "was": 123.0,
-   "stock": "71 in stock",
+   "stock": "58 in stock",
    "img": "https://images.thdstatic.com/productImages/1a63bc5b-176b-4a2b-ab99-d099989a4871/svn/white-poma-hurricane-shutters-2058w122-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
@@ -833,7 +847,7 @@
    "pct": 50,
    "now": 174.5,
    "was": 349.0,
-   "stock": "4 in stock",
+   "stock": "3 in stock",
    "img": "https://images.thdstatic.com/productImages/2261364c-8058-42e2-a924-1e4f97a009de/svn/dewalt-mud-mixer-drills-dcd130b-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
@@ -939,20 +953,6 @@
    "url": "https://www.homedepot.com/s/12%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven%20in%20Black%20with%20Case%2C%20Pizza%20Peel%20an"
   },
   {
-   "city": "Naples",
-   "brand": "Vissani",
-   "name": "1.5 cu. ft. 1000-Watt Countertop Microwave with Air Fry and Convection in Stainless Steel",
-   "pct": 50,
-   "now": 89.5,
-   "was": 179.0,
-   "stock": "1 left",
-   "img": "https://images.thdstatic.com/productImages/869828de-4373-4363-8ba6-78f6532390e4/svn/stainless-steel-vissani-countertop-microwaves-ec042a2kjclpf-64_400.jpg",
-   "zone": "Paint",
-   "where": "Front or side of store, paint desk area",
-   "lee": false,
-   "url": "https://www.homedepot.com/s/1.5%20cu.%20ft.%201000-Watt%20Countertop%20Microwave%20with%20Air%20Fry%20and%20Convection%20in%20Stainl"
-  },
-  {
    "city": "Fort Myers",
    "brand": "Scotts",
    "name": "Scott's 16 in. Manual Walk Behind Push Reel Lawn Mower",
@@ -967,10 +967,10 @@
    "url": "https://www.homedepot.com/s/Scott%27s%2016%20in.%20Manual%20Walk%20Behind%20Push%20Reel%20Lawn%20Mower"
   }
  ],
- "updated": "Dec 06, 10:17 PM ET",
+ "updated": "Dec 07, 10:00 AM ET",
  "status": {
   "PennyCentral": 56,
-  "Penny Recon": 64,
+  "Penny Recon": 65,
   "Penny Pinchin' Mom": 29,
   "Clearance Fort Myers": 23,
   "Clearance Cape Coral": 22,
@@ -986,12 +986,12 @@
    "fl": 8,
    "lee": false,
    "fl_cities": "Clermont, Naples",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": true,
    "score": 102284.3,
    "img": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
@@ -1005,18 +1005,18 @@
    "retail": 3399.0,
    "reports": 10,
    "states": 8,
-   "fl": 2,
+   "fl": 3,
    "lee": false,
    "fl_cities": "Hialeah, Tampa",
-   "last": "Yesterday",
+   "last": "2 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 2,
    "swfl": false,
-   "score": 35642.0,
+   "score": 31803.6,
    "img": "https://images.thdstatic.com/productImages/97a9204b-73c9-4732-b50b-54750fa23dea/svn/fingerprint-resistant-stainless-steel-ge-french-door-refrigerators-pvd28bynfs-64_400.jpg",
    "zone": "Paint",
    "where": "Front or side of store, paint desk area",
@@ -1026,20 +1026,20 @@
    "sku": "1009-074-829",
    "name": "ONE+ HP 18V Brushless Bagless Cordless Pet Mesh Filter Stick Vacuum Cleaner (Tool Only)",
    "retail": 199.0,
-   "reports": 266,
+   "reports": 267,
    "states": 33,
    "fl": 18,
    "lee": false,
    "fl_cities": "West Palm Beach, Brandon, Yulee, Key West",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 9029.0,
+   "score": 9035.0,
    "img": "https://images.thdstatic.com/productImages/64e0d2df-d615-4342-9aae-229886bfcc8a/svn/ryobi-stick-vacuums-pblsv716b-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
@@ -1051,16 +1051,16 @@
    "retail": 99.0,
    "reports": 269,
    "states": 40,
-   "fl": 21,
+   "fl": 22,
    "lee": false,
    "fl_cities": "Clearwater, Riverview, Miami, Naples",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": true,
    "score": 5625.9,
    "img": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_400.jpg",
@@ -1072,7 +1072,7 @@
    "sku": "168-674",
    "name": "800 lb. Capacity D-Handle Hand Truck",
    "retail": 79.0,
-   "reports": 140,
+   "reports": 142,
    "states": 29,
    "fl": 9,
    "lee": true,
@@ -1085,11 +1085,33 @@
    ],
    "age": 0,
    "swfl": true,
-   "score": 5599.8,
+   "score": 5615.6,
    "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/168674"
+  },
+  {
+   "sku": "1007-473-601",
+   "name": "ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger",
+   "retail": 199.0,
+   "reports": 34,
+   "states": 16,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 1929.0,
+   "img": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1007473601"
   },
   {
    "sku": "1004-871-058",
@@ -1100,41 +1122,19 @@
    "fl": 1,
    "lee": true,
    "fl_cities": "Cape Coral",
-   "last": "Yesterday",
+   "last": "2 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 2,
    "swfl": true,
-   "score": 2356.2,
+   "score": 1884.9,
    "img": "https://images.thdstatic.com/productImages/09cbb8f3-73f2-41c8-af8a-3fcacfa515fe/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-wall-sconces-28616-hbur-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1004871058"
-  },
-  {
-   "sku": "1007-473-601",
-   "name": "ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger",
-   "retail": 199.0,
-   "reports": 33,
-   "states": 15,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 1913.9,
-   "img": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1007473601"
   },
   {
    "sku": "1006-374-596",
@@ -1145,13 +1145,13 @@
    "fl": 6,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 1781.0,
    "img": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_400.jpg",
@@ -1168,13 +1168,13 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orlando",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 1700.0,
    "img": "https://images.thdstatic.com/productImages/6bd5bd71-f8b4-427c-a48e-2e391475d676/svn/red-milwaukee-modular-tool-storage-systems-48-22-8444-64_400.jpg",
@@ -1212,11 +1212,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "11 days ago",
+   "last": "12 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 11,
+   "age": 12,
    "swfl": false,
    "score": 1481.4,
    "img": "",
@@ -1233,11 +1233,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Clermont",
-   "last": "9 days ago",
+   "last": "10 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 9,
+   "age": 10,
    "swfl": false,
    "score": 1070.8,
    "img": "",
@@ -1254,13 +1254,13 @@
    "fl": 3,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 906.2,
    "img": "https://images.thdstatic.com/productImages/5ceb4e00-0132-4958-8813-e48f5f633224/svn/monaco-oak-lifeproof-vinyl-plank-flooring-652295314948-64_400.jpg",
@@ -1277,13 +1277,13 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 800.9,
    "img": "https://images.thdstatic.com/productImages/e2b8342a-eeef-4664-a047-e4a0a767a33d/svn/black-home-decorators-collection-vanity-lighting-knt1303ax-02-64_400.jpg",
@@ -1321,11 +1321,11 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Lakeland",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 663.8,
    "img": "",
@@ -1342,11 +1342,11 @@
    "fl": 6,
    "lee": false,
    "fl_cities": "Fort Lauderdale, Ocala, New Port Richey, Orlando",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 537.5,
    "img": "",
@@ -1363,38 +1363,17 @@
    "fl": 7,
    "lee": true,
    "fl_cities": "Daytona Beach, Fort Myers, Oviedo, Tampa",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": true,
    "score": 497.9,
    "img": "",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/1003565875"
-  },
-  {
-   "sku": "1011-059-353",
-   "name": "Cadet 10 in. Antimicrobial 2-Piece 1.28 GPF Single Flush Chair Height Round T...",
-   "retail": 209.0,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 496.9,
-   "img": "https://images.thdstatic.com/productImages/9af6bfa3-3991-40b3-a4b5-a14f4fb21cb1/svn/white-american-standard-two-piece-toilets-788bb104-020-64_400.jpg",
-   "zone": "Heating & Cooling",
-   "where": "Middle-back, HVAC aisles",
-   "url": "https://www.homedepot.com/s/1011059353"
   },
   {
    "sku": "1005-143-506",
@@ -1405,12 +1384,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 452.7,
    "img": "https://images.thdstatic.com/productImages/8f45734c-3b7c-4400-8cbf-5500679fffbb/svn/outdoor-essentials-picnic-tables-406723-64_400.jpg",
@@ -1427,11 +1406,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 417.5,
    "img": "",
@@ -1448,13 +1427,13 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Palatka",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 416.4,
    "img": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_400.jpg",
@@ -1471,6 +1450,29 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "West Palm Beach, Orange Park",
+   "last": "Yesterday",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 1,
+   "swfl": false,
+   "score": 415.1,
+   "img": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_400.jpg",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/1010362919"
+  },
+  {
+   "sku": "1012-388-248",
+   "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
+   "retail": 19.88,
+   "reports": 135,
+   "states": 30,
+   "fl": 2,
+   "lee": false,
+   "fl_cities": "Panama City",
    "last": "Today",
    "sources": [
     "PennyCentral",
@@ -1479,11 +1481,32 @@
    ],
    "age": 0,
    "swfl": false,
-   "score": 415.1,
-   "img": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_400.jpg",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/1010362919"
+   "score": 412.7,
+   "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1012388248"
+  },
+  {
+   "sku": "1011-059-353",
+   "name": "Cadet 10 in. Antimicrobial 2-Piece 1.28 GPF Single Flush Chair Height Round T...",
+   "retail": 209.0,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "2 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 2,
+   "swfl": false,
+   "score": 397.5,
+   "img": "https://images.thdstatic.com/productImages/9af6bfa3-3991-40b3-a4b5-a14f4fb21cb1/svn/white-american-standard-two-piece-toilets-788bb104-020-64_400.jpg",
+   "zone": "Heating & Cooling",
+   "where": "Middle-back, HVAC aisles",
+   "url": "https://www.homedepot.com/s/1011059353"
   },
   {
    "sku": "1001-263-564",
@@ -1494,38 +1517,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 394.0,
    "img": "https://images.thdstatic.com/productImages/e11e9645-0fe0-4aa7-aace-7a92160b27a1/svn/white-niagara-stealth-two-piece-toilets-77000whai1-n7714-n7717-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1001263564"
-  },
-  {
-   "sku": "1005-262-305",
-   "name": "Swirl 30-Watt 1 Light Chrome Modern Integrated LED Pendant Light Fixture For...",
-   "retail": 239.0,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "6 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 6,
-   "swfl": false,
-   "score": 378.8,
-   "img": "https://images.thdstatic.com/productImages/b2756ce0-66ce-499c-a34e-6854b8cf70b0/svn/chrome-artika-pendant-lights-pdt-swr-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1005262305"
   },
   {
    "sku": "1004-161-095",
@@ -1536,11 +1538,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 378.0,
    "img": "https://images.thdstatic.com/productImages/2469c0bb-bb98-4c1c-9d7a-07d5ec9d6b98/svn/black-home-decorators-collection-chandeliers-kb-55607-64_400.jpg",
@@ -1557,11 +1559,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Tampa",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 362.7,
    "img": "",
@@ -1578,12 +1580,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 347.4,
    "img": "https://images.thdstatic.com/productImages/e99c0ad7-2834-4b04-b15a-c32596f3d57e/svn/white-glacier-bay-two-piece-toilets-hdbt2061rd-64_400.jpg",
@@ -1600,41 +1602,18 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 328.9,
    "img": "https://images.thdstatic.com/productImages/0c777e21-ac49-4a13-8f94-7ad5ba11f435/svn/stainless-steel-glacier-bay-pull-down-kitchen-faucets-rf422052-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1014896259"
-  },
-  {
-   "sku": "1012-388-248",
-   "name": "800 Lumen LED Rechargeable Detachable Tripod Work Light",
-   "retail": 19.88,
-   "reports": 132,
-   "states": 29,
-   "fl": 2,
-   "lee": false,
-   "fl_cities": "Panama City",
-   "last": "2 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 2,
-   "swfl": false,
-   "score": 328.7,
-   "img": "https://images.thdstatic.com/productImages/820881bc-6a07-4009-89d8-a940a267e55f/svn/husky-work-lights-k40526-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1012388248"
   },
   {
    "sku": "1010-073-920",
@@ -1645,11 +1624,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 315.4,
    "img": "https://images.thdstatic.com/productImages/5bc27486-382e-4b8d-9bb3-4aa808f60563/svn/red-milwaukee-modular-tool-storage-systems-48-22-8447-64_400.jpg",
@@ -1666,11 +1645,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 305.9,
    "img": "https://images.thdstatic.com/productImages/8379de39-1889-4090-8185-69f359d17e0e/svn/dewalt-deburring-tools-dce710b-64_400.jpg",
@@ -1687,11 +1666,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 303.9,
    "img": "https://images.thdstatic.com/productImages/5f35fa03-6752-4572-951b-30f691b5de18/svn/shire-mount-maple-lifeproof-vinyl-plank-flooring-i167313lx-64_400.jpg",
@@ -1729,13 +1708,13 @@
    "fl": 3,
    "lee": false,
    "fl_cities": "Port St. Lucie, Oviedo",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 282.9,
    "img": "https://images.thdstatic.com/productImages/5b5d1ce8-b378-469b-99d5-79fb4143a223/svn/dewalt-drill-attachments-dwamra38-64_400.jpg",
@@ -1765,26 +1744,26 @@
    "url": "https://www.homedepot.com/s/1011853170"
   },
   {
-   "sku": "1004-296-682",
-   "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
-   "retail": 39.99,
-   "reports": 15,
-   "states": 11,
-   "fl": 0,
+   "sku": "1007-077-866",
+   "name": "Higgins 56.25 in. Black Tripod Floor Lamp With Round Base",
+   "retail": 30.29,
+   "reports": 7,
+   "states": 5,
+   "fl": 1,
    "lee": false,
    "fl_cities": "",
-   "last": "7 days ago",
+   "last": "Yesterday",
    "sources": [
-    "Penny Recon",
-    "Penny Pinchin' Mom"
+    "PennyCentral",
+    "Penny Recon"
    ],
-   "age": 7,
+   "age": 1,
    "swfl": false,
-   "score": 204.3,
-   "img": "",
+   "score": 207.0,
+   "img": "https://images.thdstatic.com/productImages/5d2131c7-0c02-4209-931d-48aa92a46c79/svn/black-hampton-bay-floor-lamps-24122-000-64_400.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1004296682"
+   "url": "https://www.homedepot.com/s/1007077866"
   },
   {
    "sku": "1004-153-623",
@@ -1808,27 +1787,6 @@
    "url": "https://www.homedepot.com/s/1004153623"
   },
   {
-   "sku": "1006-333-906",
-   "name": "Eldridge 24 in. 1-Light Brushed Nickel LED Bathroom Vanity Light Bar",
-   "retail": 99.97,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "3 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 3,
-   "swfl": false,
-   "score": 190.1,
-   "img": "https://images.thdstatic.com/productImages/b87adbaf-c09f-4e56-ad1b-0c679c577a5c/svn/brushed-nickel-hampton-bay-vanity-lighting-21191-64_400.jpg",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1006333906"
-  },
-  {
    "sku": "1006-423-742",
    "name": "Havelock 22.7 in. 1-Light Chrome Integrated LED Bathroom Vanity Light Bar with Clear Seedy Glass",
    "retail": 99.97,
@@ -1850,28 +1808,6 @@
    "url": "https://www.homedepot.com/s/1006423742"
   },
   {
-   "sku": "1007-077-866",
-   "name": "Higgins 56.25 in. Black Tripod Floor Lamp With Round Base",
-   "retail": 30.29,
-   "reports": 5,
-   "states": 4,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Today",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 183.4,
-   "img": "https://images.thdstatic.com/productImages/5d2131c7-0c02-4209-931d-48aa92a46c79/svn/black-hampton-bay-floor-lamps-24122-000-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1007077866"
-  },
-  {
    "sku": "1013-045-587",
    "name": "Brookhaven Heights Hickory 10 mm T x 7.6 in. W Waterproof Laminate Flooring (21.06 sq. ft./case)",
    "retail": 37.69,
@@ -1880,13 +1816,13 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 168.1,
    "img": "https://images.thdstatic.com/productImages/85f10621-b8c0-4c2e-94de-42b2c79a3068/svn/brookhaven-heights-home-decorators-collection-laminate-wood-flooring-hdc15-64_400.jpg",
@@ -1903,17 +1839,38 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 166.7,
    "img": "https://images.thdstatic.com/productImages/df4973f0-35f5-47aa-967d-c6ff0fb84edf/svn/white-decorative-wall-shelves-hdcae36w-64_400.jpg",
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/735996"
+  },
+  {
+   "sku": "1006-333-906",
+   "name": "Eldridge 24 in. 1-Light Brushed Nickel LED Bathroom Vanity Light Bar",
+   "retail": 99.97,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 158.4,
+   "img": "https://images.thdstatic.com/productImages/b87adbaf-c09f-4e56-ad1b-0c679c577a5c/svn/brushed-nickel-hampton-bay-vanity-lighting-21191-64_400.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1006333906"
   },
   {
    "sku": "1015-277-793",
@@ -1924,12 +1881,12 @@
    "fl": 2,
    "lee": false,
    "fl_cities": "Palm Bay",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 142.7,
    "img": "",
@@ -1946,11 +1903,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 138.7,
    "img": "",
@@ -1967,39 +1924,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 135.0,
    "img": "",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/564184"
-  },
-  {
-   "sku": "633-453",
-   "name": "#6 X 1 in. Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. Box)",
-   "retail": 37.97,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Orange Park",
-   "last": "3 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 3,
-   "swfl": false,
-   "score": 131.0,
-   "img": "https://images.thdstatic.com/productImages/34d56bcf-82c3-4854-9129-1d6855e6d0c6/svn/grabber-drywall-screws-23455-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/633453"
   },
   {
    "sku": "1002-165-889",
@@ -2010,17 +1945,39 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 124.5,
    "img": "https://images.thdstatic.com/productImages/32976433-2858-4ce8-b455-cd82058b1ba7/svn/weber-specialty-grilling-utensils-7649-64_400.jpg",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
    "url": "https://www.homedepot.com/s/1002165889"
+  },
+  {
+   "sku": "1004-296-682",
+   "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
+   "retail": 39.99,
+   "reports": 15,
+   "states": 11,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "8 days ago",
+   "sources": [
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 122.6,
+   "img": "",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1004296682"
   },
   {
    "sku": "1010-096-155",
@@ -2031,18 +1988,40 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 113.7,
    "img": "https://images.thdstatic.com/productImages/3ab45b41-9974-48e6-9a4c-74fc6dcfa641/svn/husky-oscillating-sprinklers-10506hddi-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1010096155"
+  },
+  {
+   "sku": "633-453",
+   "name": "#6 X 1 in. Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. Box)",
+   "retail": 37.97,
+   "reports": 2,
+   "states": 2,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Orange Park",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 109.2,
+   "img": "https://images.thdstatic.com/productImages/34d56bcf-82c3-4854-9129-1d6855e6d0c6/svn/grabber-drywall-screws-23455-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/633453"
   },
   {
    "sku": "1015-053-805",
@@ -2053,11 +2032,11 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "Vero Beach, Fort Pierce, Melbourne, Jacksonville",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 108.5,
    "img": "",
@@ -2074,11 +2053,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 108.3,
    "img": "https://images.thdstatic.com/productImages/6b38fc38-d494-4e60-aefd-217ab71650ee/svn/husky-pulsating-sprinklers-10507hddi-64_400.jpg",
@@ -2095,28 +2074,6 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 2,
-   "swfl": false,
-   "score": 99.1,
-   "img": "https://images.thdstatic.com/productImages/3862962f-c0f5-4b97-a74a-536d9dc281f1/svn/diablo-reciprocating-saw-blades-ds0908cfap-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1013121020"
-  },
-  {
-   "sku": "1010-028-537",
-   "name": "4000 sq. Ft. Poly Base Oscillating Sprinkler",
-   "retail": 17.82,
-   "reports": 11,
-   "states": 8,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
    "last": "3 days ago",
    "sources": [
     "PennyCentral",
@@ -2124,11 +2081,11 @@
    ],
    "age": 3,
    "swfl": false,
-   "score": 98.9,
-   "img": "https://images.thdstatic.com/productImages/9d6763e8-e79e-4765-806b-c3a7a4c44b87/svn/husky-oscillating-sprinklers-622531-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1010028537"
+   "score": 99.1,
+   "img": "https://images.thdstatic.com/productImages/3862962f-c0f5-4b97-a74a-536d9dc281f1/svn/diablo-reciprocating-saw-blades-ds0908cfap-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1013121020"
   },
   {
    "sku": "307-343",
@@ -2139,13 +2096,13 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Jacksonville",
-   "last": "Today",
+   "last": "Yesterday",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 0,
+   "age": 1,
    "swfl": false,
    "score": 94.5,
    "img": "https://images.thdstatic.com/productImages/c4b84d2a-3b1d-4dd2-89e1-8e0c27c05066/svn/melnor-revolving-sprinklers-7800-64_400.jpg",
@@ -2162,17 +2119,39 @@
    "fl": 7,
    "lee": false,
    "fl_cities": "Orange Park, St. Augustine, Jacksonville, Palatka",
-   "last": "13 days ago",
+   "last": "2 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 13,
+   "age": 14,
    "swfl": false,
    "score": 91.3,
    "img": "",
    "zone": "Electrical",
    "where": "Middle of store, electrical aisles",
    "url": "https://www.homedepot.com/s/155180"
+  },
+  {
+   "sku": "1014-630-066",
+   "name": "Original Equipment 3-in-1 Blade for 21 in. Walk-Behind Lawn Mowers with a Bow-Tie Center Hole OE# 942-0741",
+   "retail": 25.98,
+   "reports": 1,
+   "states": 1,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Yesterday",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon"
+   ],
+   "age": 1,
+   "swfl": false,
+   "score": 88.8,
+   "img": "https://images.thdstatic.com/productImages/5d2dc2d8-44c6-474a-b53c-31c14a97ad0a/svn/genuine-factory-parts-lawn-mower-blades-490-100-f084-64_400.jpg",
+   "zone": "Tools / Work Gear",
+   "where": "Front-to-middle, power tools and hand tool aisles",
+   "url": "https://www.homedepot.com/s/1014630066"
   },
   {
    "sku": "342574",
@@ -2183,17 +2162,39 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Melbourne",
-   "last": "4 weeks ago",
+   "last": "5 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 28,
+   "age": 35,
    "swfl": false,
    "score": 88.6,
    "img": "",
    "zone": "Outdoor / Garden",
    "where": "Garden center or outdoor living, usually outside or at the front",
    "url": "https://www.homedepot.com/s/342574"
+  },
+  {
+   "sku": "1010-028-537",
+   "name": "4000 sq. Ft. Poly Base Oscillating Sprinkler",
+   "retail": 17.82,
+   "reports": 11,
+   "states": 8,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "4 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 82.4,
+   "img": "https://images.thdstatic.com/productImages/9d6763e8-e79e-4765-806b-c3a7a4c44b87/svn/husky-oscillating-sprinklers-622531-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1010028537"
   },
   {
    "sku": "1011-950-697",
@@ -2225,11 +2226,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 weeks ago",
+   "last": "5 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 28,
+   "age": 35,
    "swfl": false,
    "score": 75.9,
    "img": "",
@@ -2259,27 +2260,6 @@
    "url": "https://www.homedepot.com/s/1012617244"
   },
   {
-   "sku": "1014-630-066",
-   "name": "Original Equipment 3-In-1 Blade For 21 in. Walk-Behind Lawn Mowers With A Bow...",
-   "retail": 25.98,
-   "reports": 1,
-   "states": 1,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Today",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 71.0,
-   "img": "https://images.thdstatic.com/productImages/5d2dc2d8-44c6-474a-b53c-31c14a97ad0a/svn/genuine-factory-parts-lawn-mower-blades-490-100-f084-64_400.jpg",
-   "zone": "Tools / Work Gear",
-   "where": "Front-to-middle, power tools and hand tool aisles",
-   "url": "https://www.homedepot.com/s/1014630066"
-  },
-  {
    "sku": "1006-037-305",
    "name": "Decora Smart Wi-Fi Dimmer (2nd Gen) No Hub Required, Works with Google, Alexa, HomeKit, Anywhere Companions, White",
    "retail": 51.4,
@@ -2288,11 +2268,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Miami",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 65.6,
    "img": "",
@@ -2322,29 +2302,6 @@
    "url": "https://www.homedepot.com/s/1012951109"
   },
   {
-   "sku": "1009-951-214",
-   "name": "Adjustable Zinc Impact Sprinkler On Heavy-Duty Spike",
-   "retail": 7.98,
-   "reports": 5,
-   "states": 5,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Jacksonville",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 58.0,
-   "img": "https://images.thdstatic.com/productImages/696401a1-4c27-4276-95d8-cad7f9dd1f47/svn/husky-pulsating-sprinklers-27687-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1009951214"
-  },
-  {
    "sku": "1015-399-905",
    "name": "Black Cut Level 1 Nitrile Dipped Gloves-L",
    "retail": 24.88,
@@ -2364,6 +2321,50 @@
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/1015399905"
+  },
+  {
+   "sku": "1009-951-214",
+   "name": "Adjustable Zinc Impact Sprinkler On Heavy-Duty Spike",
+   "retail": 7.98,
+   "reports": 5,
+   "states": 5,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Jacksonville",
+   "last": "2 days ago",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 2,
+   "swfl": false,
+   "score": 46.4,
+   "img": "https://images.thdstatic.com/productImages/696401a1-4c27-4276-95d8-cad7f9dd1f47/svn/husky-pulsating-sprinklers-27687-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1009951214"
+  },
+  {
+   "sku": "1000-548-241",
+   "name": "25 lb. Pull Reversible Blue Magnetic Hook",
+   "retail": 18.95,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 45.1,
+   "img": "https://images.thdstatic.com/productImages/849321da-5655-4c58-8a73-efd7701976a9/svn/master-magnet-magnets-96804-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1000548241"
   },
   {
    "sku": "1015-399-906",
@@ -2416,11 +2417,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 40.8,
    "img": "",
@@ -2437,12 +2438,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 38.4,
    "img": "https://images.thdstatic.com/productImages/39e2f6b4-f957-4a64-87de-99e648b0f09a/svn/blacks-gorilla-floor-protection-furniture-accessories-h5046-64_400.jpg",
@@ -2470,6 +2471,27 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1012438212"
+  },
+  {
+   "sku": "1010-861-874",
+   "name": "Gorilla Outdoor Wrought Iron Caps Berber",
+   "retail": 8.48,
+   "reports": 4,
+   "states": 3,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 37.8,
+   "img": "https://images.thdstatic.com/productImages/12da038a-5c13-4895-910f-f2895ef390d3/svn/blacks-gorilla-floor-protection-furniture-accessories-h5040-64_400.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "url": "https://www.homedepot.com/s/1010861874"
   },
   {
    "sku": "1007-984-718",
@@ -2501,11 +2523,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 36.4,
    "img": "https://images.thdstatic.com/productImages/b0aecfac-a1b9-4dcf-87c7-a2d042f67073/svn/grays-everbilt-casters-4334324eb-64_400.jpg",
@@ -2535,28 +2557,6 @@
    "url": "https://www.homedepot.com/s/1011926601"
   },
   {
-   "sku": "1009-458-770",
-   "name": "Dual Directional Soft White LED Plug-In Brushed Nickel Night Light with Automatic Dusk to Dawn",
-   "retail": 5.98,
-   "reports": 4,
-   "states": 3,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Casselberry",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 33.3,
-   "img": "https://images.thdstatic.com/productImages/d7657e48-1509-4bc4-b832-e75847a0e901/svn/night-lights-nl-deli-ntsw-64_400.jpg",
-   "zone": "Lighting & Fans",
-   "where": "Middle of store, lighting aisles",
-   "url": "https://www.homedepot.com/s/1009458770"
-  },
-  {
    "sku": "1011-585-025",
    "name": "6 in. LED InfinitiEdge Recessed Retrofit Light Trim, Adjustable CCT",
    "retail": 16.97,
@@ -2565,11 +2565,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 32.9,
    "img": "",
@@ -2586,11 +2586,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 days ago",
+   "last": "3 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 2,
+   "age": 3,
    "swfl": false,
    "score": 30.9,
    "img": "https://images.thdstatic.com/productImages/f323669e-4fd2-4d3f-a3bd-18e6b9033446/svn/orbit-revolving-sprinklers-26057-64_400.jpg",
@@ -2607,12 +2607,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 30.7,
    "img": "https://images.thdstatic.com/productImages/e98c3d98-50e2-4324-8440-4a9c3bf5f6a9/svn/grays-everbilt-casters-4040045eb-64_400.jpg",
@@ -2650,12 +2650,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "4 days ago",
+   "last": "5 days ago",
    "sources": [
     "PennyCentral",
     "Penny Pinchin' Mom"
    ],
-   "age": 4,
+   "age": 5,
    "swfl": false,
    "score": 27.1,
    "img": "",
@@ -2664,25 +2664,26 @@
    "url": "https://www.homedepot.com/s/1010861870"
   },
   {
-   "sku": "1010-861-874",
-   "name": "Gorilla Outdoor Wrought Iron Caps Berber",
-   "retail": 8.48,
-   "reports": 2,
-   "states": 2,
-   "fl": 0,
+   "sku": "1009-458-770",
+   "name": "Dual Directional Soft White LED Plug-In Brushed Nickel Night Light with Automatic Dusk to Dawn",
+   "retail": 5.98,
+   "reports": 4,
+   "states": 3,
+   "fl": 1,
    "lee": false,
-   "fl_cities": "",
+   "fl_cities": "Casselberry",
    "last": "2 days ago",
    "sources": [
-    "PennyCentral"
+    "PennyCentral",
+    "Penny Recon"
    ],
    "age": 2,
    "swfl": false,
-   "score": 20.4,
-   "img": "https://images.thdstatic.com/productImages/12da038a-5c13-4895-910f-f2895ef390d3/svn/blacks-gorilla-floor-protection-furniture-accessories-h5040-64_400.jpg",
-   "zone": "Outdoor / Garden",
-   "where": "Garden center or outdoor living, usually outside or at the front",
-   "url": "https://www.homedepot.com/s/1010861874"
+   "score": 26.7,
+   "img": "https://images.thdstatic.com/productImages/d7657e48-1509-4bc4-b832-e75847a0e901/svn/night-lights-nl-deli-ntsw-64_400.jpg",
+   "zone": "Lighting & Fans",
+   "where": "Middle of store, lighting aisles",
+   "url": "https://www.homedepot.com/s/1009458770"
   },
   {
    "sku": "1010-984-022",
@@ -2756,11 +2757,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "10 days ago",
+   "last": "11 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 10,
+   "age": 11,
    "swfl": false,
    "score": 13.1,
    "img": "",
@@ -2798,11 +2799,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 days ago",
+   "last": "6 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 5,
+   "age": 6,
    "swfl": false,
    "score": 10.7,
    "img": "https://images.thdstatic.com/productImages/a62770bd-13f6-44cf-89db-ab34e392d1eb/svn/whites-everbilt-casters-49055-64_400.jpg",
@@ -2819,38 +2820,17 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "11 days ago",
+   "last": "12 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 11,
+   "age": 12,
    "swfl": false,
    "score": 9.6,
    "img": "",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/766881"
-  },
-  {
-   "sku": "871381",
-   "name": "1-1/4 in. Platinum Closet Pole End Caps (2-Pack)",
-   "retail": 4.98,
-   "reports": 1,
-   "states": 1,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Jacksonville",
-   "last": "7 days ago",
-   "sources": [
-    "Penny Recon"
-   ],
-   "age": 7,
-   "swfl": false,
-   "score": 9.1,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/871381"
   },
   {
    "sku": "1003-076-275",
@@ -2903,17 +2883,38 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "6 days ago",
+   "last": "7 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 6,
+   "age": 7,
    "swfl": false,
    "score": 7.1,
    "img": "https://images.thdstatic.com/productImages/009aea61-968d-4513-af39-1b6116273d02/svn/white-dap-caulk-18436-64_400.jpg",
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1001392637"
+  },
+  {
+   "sku": "871381",
+   "name": "1-1/4 in. Platinum Closet Pole End Caps (2-Pack)",
+   "retail": 4.98,
+   "reports": 1,
+   "states": 1,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Jacksonville",
+   "last": "8 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 8,
+   "swfl": false,
+   "score": 5.4,
+   "img": "",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/871381"
   },
   {
    "sku": "1001514599",
@@ -2961,8 +2962,8 @@
    "sku": "1004-100-349",
    "name": "SKU 1004100349",
    "retail": 0.01,
-   "reports": 1,
-   "states": 1,
+   "reports": 2,
+   "states": 2,
    "fl": 0,
    "lee": false,
    "fl_cities": "",
@@ -2987,11 +2988,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "3 days ago",
+   "last": "4 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 3,
+   "age": 4,
    "swfl": false,
    "score": 0.0,
    "img": "",
@@ -3008,11 +3009,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "3 days ago",
+   "last": "4 days ago",
    "sources": [
     "PennyCentral"
    ],
-   "age": 3,
+   "age": 4,
    "swfl": false,
    "score": 0.0,
    "img": "",
