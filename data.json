@@ -981,7 +981,7 @@
    "url": "https://www.homedepot.com/s/18V%202.0%20Ah%20Lithium-Ion%20Battery"
   }
  ],
- "updated": "Dec 08, 11:31 AM ET",
+ "updated": "Dec 08, 09:28 PM ET",
  "status": {
   "PennyCentral": 56,
   "Penny Recon": 68,
@@ -1063,9 +1063,9 @@
    "sku": "168-674",
    "name": "800 lb. Capacity D-Handle Hand Truck",
    "retail": 79.0,
-   "reports": 151,
+   "reports": 155,
    "states": 29,
-   "fl": 11,
+   "fl": 12,
    "lee": true,
    "fl_cities": "Pace, Boynton Beach, Tallahassee, Fort Myers",
    "last": "Today",
@@ -1076,7 +1076,7 @@
    ],
    "age": 0,
    "swfl": true,
-   "score": 6046.9,
+   "score": 6077.9,
    "img": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_400.jpg",
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
@@ -1086,20 +1086,20 @@
    "sku": "215-583",
    "name": "12 inch Rough In Two-Piece 1.1 GPF/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
    "retail": 99.0,
-   "reports": 269,
+   "reports": 270,
    "states": 40,
    "fl": 22,
    "lee": false,
    "fl_cities": "Clearwater, Riverview, Miami, Naples",
-   "last": "2 days ago",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 2,
+   "age": 0,
    "swfl": true,
-   "score": 4500.7,
+   "score": 5629.6,
    "img": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
@@ -1303,6 +1303,27 @@
    "url": "https://www.homedepot.com/s/1013220221"
   },
   {
+   "sku": "1009-024-341",
+   "name": "33 in. Drop-In 60/40 Double Bowl 18 Gauge Stainless Steel Kitchen Sink With P...",
+   "retail": 329.0,
+   "reports": 2,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 987.0,
+   "img": "https://images.thdstatic.com/productImages/5796d732-21f0-46cc-b29d-078758bbf8f7/svn/stainless-steel-glacier-bay-drop-in-kitchen-sinks-vt3322g2-64_400.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/1009024341"
+  },
+  {
    "sku": "1008-815-237",
    "name": "Dolancourt Tight Radius 33 in. Drop-In Single Bowl 18 Gauge Stainless Steel K...",
    "retail": 369.0,
@@ -1475,6 +1496,29 @@
    "url": "https://www.homedepot.com/s/1003565875"
   },
   {
+   "sku": "1010-362-919",
+   "name": "20-32 AWG Low Voltage Wire Stripper/Cutter With Dipped Grip",
+   "retail": 21.97,
+   "reports": 38,
+   "states": 20,
+   "fl": 4,
+   "lee": false,
+   "fl_cities": "West Palm Beach, Orange Park",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 420.9,
+   "img": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_400.jpg",
+   "zone": "Electrical",
+   "where": "Middle of store, electrical aisles",
+   "url": "https://www.homedepot.com/s/1010362919"
+  },
+  {
    "sku": "1004-869-199",
    "name": "Elmbrook 60 in. x 30.25 in. Soaking Bathtub with Left-Hand Drain in White",
    "retail": 439.0,
@@ -1563,29 +1607,6 @@
    "url": "https://www.homedepot.com/s/277533"
   },
   {
-   "sku": "1010-362-919",
-   "name": "20-32 AWG Low Voltage Wire Stripper/Cutter With Dipped Grip",
-   "retail": 21.97,
-   "reports": 36,
-   "states": 19,
-   "fl": 4,
-   "lee": false,
-   "fl_cities": "West Palm Beach, Orange Park",
-   "last": "2 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 2,
-   "swfl": false,
-   "score": 332.1,
-   "img": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_400.jpg",
-   "zone": "Electrical",
-   "where": "Middle of store, electrical aisles",
-   "url": "https://www.homedepot.com/s/1010362919"
-  },
-  {
    "sku": "1006-333-906",
    "name": "Eldridge 24 in. 1-Light Brushed Nickel LED Bathroom Vanity Light Bar",
    "retail": 99.97,
@@ -1628,25 +1649,26 @@
    "url": "https://www.homedepot.com/s/1008056500"
   },
   {
-   "sku": "1014-772-622",
-   "name": "20v MAX Cordless Pipe Deburring Tool (Tool-Only)",
-   "retail": 160.81,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
+   "sku": "317-603",
+   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head In Polished Chrome",
+   "retail": 49.98,
+   "reports": 3,
+   "states": 3,
+   "fl": 1,
    "lee": false,
-   "fl_cities": "",
-   "last": "4 days ago",
+   "fl_cities": "Titusville",
+   "last": "Today",
    "sources": [
-    "PennyCentral"
+    "PennyCentral",
+    "Penny Recon"
    ],
-   "age": 4,
+   "age": 0,
    "swfl": false,
-   "score": 254.9,
-   "img": "https://images.thdstatic.com/productImages/8379de39-1889-4090-8185-69f359d17e0e/svn/dewalt-deburring-tools-dce710b-64_400.jpg",
+   "score": 250.2,
+   "img": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_400.jpg",
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/1014772622"
+   "url": "https://www.homedepot.com/s/317603"
   },
   {
    "sku": "1010-435-370",
@@ -1732,28 +1754,6 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1007767243"
-  },
-  {
-   "sku": "317-603",
-   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head In Polished Chrome",
-   "retail": 49.98,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Titusville",
-   "last": "Today",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 0,
-   "swfl": false,
-   "score": 215.5,
-   "img": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_400.jpg",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/317603"
   },
   {
    "sku": "1000-039-934",
@@ -1970,28 +1970,6 @@
    "url": "https://www.homedepot.com/s/1013045587"
   },
   {
-   "sku": "633-453",
-   "name": "#6 X 1 in. Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. Box)",
-   "retail": 37.97,
-   "reports": 2,
-   "states": 2,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "Orange Park",
-   "last": "5 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon"
-   ],
-   "age": 5,
-   "swfl": false,
-   "score": 109.2,
-   "img": "https://images.thdstatic.com/productImages/34d56bcf-82c3-4854-9129-1d6855e6d0c6/svn/grabber-drywall-screws-23455-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/633453"
-  },
-  {
    "sku": "1015-053-805",
    "name": "5/8 in. dia. x 100 ft. Contractor Grade Garden Hose",
    "retail": 24.98,
@@ -2121,6 +2099,27 @@
    "url": "https://www.homedepot.com/s/342574"
   },
   {
+   "sku": "633453",
+   "name": "#6 x 1 in Phillips Scavenger Head Coarse Thread Drywall Screw (5 lb. box)",
+   "retail": 37.97,
+   "reports": 2,
+   "states": 2,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "Orange Park",
+   "last": "4 days ago",
+   "sources": [
+    "Penny Recon"
+   ],
+   "age": 4,
+   "swfl": false,
+   "score": 87.3,
+   "img": "",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/633453"
+  },
+  {
    "sku": "1010-098-895",
    "name": "Metal Pulsating Sprinkler With Tripod",
    "retail": 36.09,
@@ -2162,28 +2161,6 @@
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/1015277793"
-  },
-  {
-   "sku": "1010-028-537",
-   "name": "4000 sq. Ft. Poly Base Oscillating Sprinkler",
-   "retail": 17.82,
-   "reports": 11,
-   "states": 8,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "5 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 5,
-   "swfl": false,
-   "score": 82.4,
-   "img": "https://images.thdstatic.com/productImages/9d6763e8-e79e-4765-806b-c3a7a4c44b87/svn/husky-oscillating-sprinklers-622531-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1010028537"
   },
   {
    "sku": "1011-950-697",
@@ -2335,6 +2312,27 @@
    "url": "https://www.homedepot.com/s/1012951109"
   },
   {
+   "sku": "1010-028-536",
+   "name": "PRO Thumb Control Adjustable Tip Nozzle",
+   "retail": 16.28,
+   "reports": 4,
+   "states": 3,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 63.1,
+   "img": "https://images.thdstatic.com/productImages/5749c901-d03c-48bd-ac78-207777c02483/svn/husky-hose-nozzles-622044-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1010028536"
+  },
+  {
    "sku": "1009-951-214",
    "name": "Adjustable Zinc Impact Sprinkler On Heavy-Duty Spike",
    "retail": 7.98,
@@ -2401,6 +2399,27 @@
    "url": "https://www.homedepot.com/s/1015399905"
   },
   {
+   "sku": "1008-106-386",
+   "name": "Diamond Plate Grill Mat",
+   "retail": 22.24,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 52.9,
+   "img": "https://images.thdstatic.com/productImages/e8ce5a9c-83e5-4958-b8f7-1b6761f3ecff/svn/nexgrill-deck-grill-mats-530-0043g-64_400.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "url": "https://www.homedepot.com/s/1008106386"
+  },
+  {
    "sku": "1010-861-870",
    "name": "Gorilla Floor Protection Gorilla Outdoor Clear Sleeve Rect Small Pads",
    "retail": 8.4,
@@ -2442,27 +2461,6 @@
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1012707432"
-  },
-  {
-   "sku": "1010-028-536",
-   "name": "PRO Thumb Control Adjustable Tip Nozzle",
-   "retail": 16.28,
-   "reports": 2,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 48.8,
-   "img": "https://images.thdstatic.com/productImages/5749c901-d03c-48bd-ac78-207777c02483/svn/husky-hose-nozzles-622044-64_400.jpg",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1010028536"
   },
   {
    "sku": "1000-548-241",
@@ -2652,6 +2650,27 @@
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
    "url": "https://www.homedepot.com/s/1011926601"
+  },
+  {
+   "sku": "1008-620-162",
+   "name": "Rinse And Refresh Odor Remover Fresh Lavender Scent Liquid Fabric Softener, 7...",
+   "retail": 14.36,
+   "reports": 1,
+   "states": 1,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 34.1,
+   "img": "https://images.thdstatic.com/productImages/a58fbe64-a95f-4925-a597-d722781e84f9/svn/downy-fabric-softeners-003700088981-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1008620162"
   },
   {
    "sku": "1011-585-025",
@@ -2928,6 +2947,27 @@
    "url": "https://www.homedepot.com/s/871381"
   },
   {
+   "sku": "1010028537",
+   "name": "4000 sq. ft. Poly Base Oscillating Sprinkler",
+   "retail": 0,
+   "reports": 0,
+   "states": 0,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "",
+   "sources": [
+    "Penny Pinchin' Mom"
+   ],
+   "age": 99,
+   "swfl": false,
+   "score": 4.5,
+   "img": "",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1010028537"
+  },
+  {
    "sku": "1014896259",
    "name": "Paige Semi Professional Single Handle Pull-Down Kitchen Faucet with Rotatable Spray Head in Stainless Steel",
    "retail": 0,
@@ -3096,6 +3136,48 @@
    "url": "https://www.homedepot.com/s/1007928353"
   },
   {
+   "sku": "1010-296-587",
+   "name": "Jiffy 25 Medium Peat Pellet Seed Starting Kit With SUPERTHRIVE And Labels",
+   "retail": 0.01,
+   "reports": 3,
+   "states": 3,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 0.0,
+   "img": "https://images.thdstatic.com/productImages/6c732e95-ab52-4612-9902-a50177daddc7/svn/jiffy-hydroponic-seed-starters-j425gs-16h-64_400.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1010296587"
+  },
+  {
+   "sku": "168-174",
+   "name": "SKU 168174",
+   "retail": 0.01,
+   "reports": 2,
+   "states": 2,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 0.0,
+   "img": "",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/168174"
+  },
+  {
    "sku": "1004-100-349",
    "name": "SKU 1004100349",
    "retail": 0.01,
@@ -3115,48 +3197,6 @@
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1004100349"
-  },
-  {
-   "sku": "174-168",
-   "name": "SKU 174168",
-   "retail": 0.01,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "5 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 5,
-   "swfl": false,
-   "score": 0.0,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/174168"
-  },
-  {
-   "sku": "168-174",
-   "name": "SKU 168174",
-   "retail": 0.01,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "5 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 5,
-   "swfl": false,
-   "score": 0.0,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/168174"
   }
  ]
 }
