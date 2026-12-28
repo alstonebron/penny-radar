@@ -575,7 +575,7 @@
    "url": "https://www.homedepot.com/s/ONE%2B%2018V%20Cordless%20Bug%20Zapper%20%28Tool%20Only%29"
   }
  ],
- "updated": "Dec 28, 12:58 AM ET",
+ "updated": "Dec 28, 11:16 AM ET",
  "status": {
   "PennyCentral": 56,
   "Penny Recon": 59,
@@ -611,20 +611,20 @@
    "sku": "1004-823-256",
    "name": "Profile 27.9 cu. ft. Smart 4-Door French Door Refrigerator with Door-in-Door in Fingerprint resistant, stainless Steel",
    "retail": 3399.0,
-   "reports": 16,
-   "states": 10,
+   "reports": 17,
+   "states": 11,
    "fl": 3,
    "lee": false,
    "fl_cities": "Hialeah, Tampa",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 46241.3,
+   "score": 47106.3,
    "img": "https://images.thdstatic.com/productImages/97a9204b-73c9-4732-b50b-54750fa23dea/svn/fingerprint-resistant-stainless-steel-ge-french-door-refrigerators-pvd28bynfs-64_100.jpg",
    "zone": "Paint",
    "where": "Front or side of store, paint desk area",
@@ -657,20 +657,20 @@
    "sku": "1006-374-596",
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
    "retail": 69.97,
-   "reports": 82,
+   "reports": 83,
    "states": 23,
    "fl": 7,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 2063.0,
+   "score": 2068.5,
    "img": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_100.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -685,11 +685,11 @@
    "fl": 10,
    "lee": false,
    "fl_cities": "Sebring, New Port Richey, Punta Gorda, Lake Wales",
-   "last": "13 days ago",
+   "last": "2 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 13,
+   "age": 14,
    "swfl": true,
    "score": 1939.6,
    "img": "",
@@ -891,6 +891,27 @@
    "url": "https://www.homedepot.com/s/317603"
   },
   {
+   "sku": "503-977",
+   "name": "Deluxe Riding Mower Cover",
+   "retail": 87.45,
+   "reports": 7,
+   "states": 6,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 478.2,
+   "img": "https://images.thdstatic.com/productImages/a8306cee-380d-4e13-bbae-85ed55c09c43/svn/john-deere-lawn-mower-covers-93617-64_100.jpg",
+   "zone": "Outdoor / Garden",
+   "where": "Garden center or outdoor living, usually outside or at the front",
+   "url": "https://www.homedepot.com/s/503977"
+  },
+  {
    "sku": "1009-024-341",
    "name": "33 in. Drop-In 60/40 Double Bowl 18 Gauge Stainless Steel Kitchen Sink With P...",
    "retail": 329.0,
@@ -910,27 +931,6 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1009024341"
-  },
-  {
-   "sku": "503-977",
-   "name": "Deluxe Riding Mower Cover",
-   "retail": 87.45,
-   "reports": 6,
-   "states": 6,
-   "fl": 1,
-   "lee": false,
-   "fl_cities": "",
-   "last": "Yesterday",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 1,
-   "swfl": false,
-   "score": 452.6,
-   "img": "https://images.thdstatic.com/productImages/a8306cee-380d-4e13-bbae-85ed55c09c43/svn/john-deere-lawn-mower-covers-93617-64_100.jpg",
-   "zone": "Outdoor / Garden",
-   "where": "Garden center or outdoor living, usually outside or at the front",
-   "url": "https://www.homedepot.com/s/503977"
   },
   {
    "sku": "1008-778-891",
@@ -1008,12 +1008,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 279.3,
    "img": "",
@@ -1072,12 +1072,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "13 days ago",
+   "last": "2 weeks ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 13,
+   "age": 14,
    "swfl": false,
    "score": 249.1,
    "img": "",
@@ -1116,11 +1116,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 208.7,
    "img": "",
@@ -1201,12 +1201,12 @@
    "fl": 1,
    "lee": true,
    "fl_cities": "Fort Myers",
-   "last": "13 days ago",
+   "last": "2 weeks ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 13,
+   "age": 14,
    "swfl": true,
    "score": 166.4,
    "img": "",
@@ -1223,12 +1223,12 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "West Palm Beach, Orange Park",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 142.2,
    "img": "",
@@ -1478,11 +1478,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "2 weeks ago",
+   "last": "3 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 14,
+   "age": 21,
    "swfl": false,
    "score": 76.0,
    "img": "",
@@ -1711,11 +1711,11 @@
    "fl": 4,
    "lee": false,
    "fl_cities": "Vero Beach, Fort Pierce, Melbourne, Jacksonville",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 54.2,
    "img": "",
@@ -1986,11 +1986,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "11 days ago",
+   "last": "12 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 11,
+   "age": 12,
    "swfl": false,
    "score": 29.2,
    "img": "",
@@ -2028,11 +2028,11 @@
    "fl": 1,
    "lee": true,
    "fl_cities": "Fort Myers",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": true,
    "score": 28.2,
    "img": "",
@@ -2133,11 +2133,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 22.8,
    "img": "",
@@ -2175,11 +2175,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 22.6,
    "img": "",
@@ -2282,11 +2282,11 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 20.4,
    "img": "",
@@ -2303,12 +2303,12 @@
    "fl": 0,
    "lee": false,
    "fl_cities": "",
-   "last": "12 days ago",
+   "last": "13 days ago",
    "sources": [
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 12,
+   "age": 13,
    "swfl": false,
    "score": 20.2,
    "img": "",
@@ -2409,11 +2409,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "5 weeks ago",
+   "last": "6 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 35,
+   "age": 42,
    "swfl": false,
    "score": 16.4,
    "img": "",
@@ -2556,11 +2556,11 @@
    "fl": 1,
    "lee": false,
    "fl_cities": "Orange Park",
-   "last": "4 weeks ago",
+   "last": "5 weeks ago",
    "sources": [
     "Penny Recon"
    ],
-   "age": 28,
+   "age": 35,
    "swfl": false,
    "score": 6.6,
    "img": "",
