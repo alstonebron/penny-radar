@@ -603,7 +603,7 @@
    "url": "https://www.homedepot.com/s/Scott%27s%2016%20in.%20Manual%20Walk%20Behind%20Push%20Reel%20Lawn%20Mower"
   }
  ],
- "updated": "Dec 29, 05:40 PM ET",
+ "updated": "Dec 29, 10:26 PM ET",
  "status": {
   "PennyCentral": 56,
   "Penny Recon": 59,
@@ -707,20 +707,20 @@
    "sku": "1006-374-596",
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
    "retail": 69.97,
-   "reports": 83,
+   "reports": 84,
    "states": 23,
    "fl": 7,
    "lee": false,
    "fl_cities": "Yulee, Tampa, Palm Coast, St. Petersburg",
-   "last": "Yesterday",
+   "last": "Today",
    "sources": [
     "PennyCentral",
     "Penny Recon",
     "Penny Pinchin' Mom"
    ],
-   "age": 1,
+   "age": 0,
    "swfl": false,
-   "score": 2068.5,
+   "score": 2074.0,
    "img": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_100.jpg",
    "zone": "Lighting & Fans",
    "where": "Middle of store, lighting aisles",
@@ -746,6 +746,29 @@
    "zone": "Storage / Organization",
    "where": "Middle of store, storage aisles",
    "url": "https://www.homedepot.com/s/1007712596"
+  },
+  {
+   "sku": "317-603",
+   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head In Polished Chrome",
+   "retail": 49.98,
+   "reports": 11,
+   "states": 5,
+   "fl": 6,
+   "lee": true,
+   "fl_cities": "Orange Park, Melbourne, Palm Bay, Fort Myers",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": true,
+   "score": 1482.5,
+   "img": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_100.jpg",
+   "zone": "Plumbing / Bath",
+   "where": "Back-center of store, near Kitchen and Bath showrooms",
+   "url": "https://www.homedepot.com/s/317603"
   },
   {
    "sku": "1010-073-920",
@@ -983,28 +1006,6 @@
    "url": "https://www.homedepot.com/s/1009024341"
   },
   {
-   "sku": "317603",
-   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
-   "retail": 49.98,
-   "reports": 10,
-   "states": 5,
-   "fl": 5,
-   "lee": true,
-   "fl_cities": "Orange Park, Melbourne, Palm Bay, Fort Myers",
-   "last": "13 days ago",
-   "sources": [
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 13,
-   "swfl": true,
-   "score": 440.9,
-   "img": "",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/317603"
-  },
-  {
    "sku": "1003-619-907",
    "name": "Sedgewood 24.5 in. W x 18.75 in. D x 34.375 in. H Single Sink Bath Vanity in White with Arctic Solid Surface Top",
    "retail": 359.0,
@@ -1024,29 +1025,6 @@
    "zone": "Plumbing / Bath",
    "where": "Back-center of store, near Kitchen and Bath showrooms",
    "url": "https://www.homedepot.com/s/1003619907"
-  },
-  {
-   "sku": "1014-175-343",
-   "name": "Monaco Oak 22 MIL x 9.06 in. W x 48.03 in. L Click Lock Waterproof Vinyl Plank Flooring (21.15 sq. ft. /Case)",
-   "retail": 63.24,
-   "reports": 20,
-   "states": 10,
-   "fl": 3,
-   "lee": false,
-   "fl_cities": "",
-   "last": "13 days ago",
-   "sources": [
-    "PennyCentral",
-    "Penny Recon",
-    "Penny Pinchin' Mom"
-   ],
-   "age": 13,
-   "swfl": false,
-   "score": 368.0,
-   "img": "https://images.thdstatic.com/productImages/5ceb4e00-0132-4958-8813-e48f5f633224/svn/monaco-oak-lifeproof-vinyl-plank-flooring-652295314948-64_100.jpg",
-   "zone": "Building Materials / Flooring",
-   "where": "Back of store, flooring and lumber",
-   "url": "https://www.homedepot.com/s/1014175343"
   },
   {
    "sku": "1006-423-739",
@@ -1178,6 +1156,28 @@
    "url": "https://www.homedepot.com/s/1004869199"
   },
   {
+   "sku": "1014-175-343",
+   "name": "Monaco Oak 22 MIL x 9.06 in. W x 48.03 in. L Click Lock Waterproof Vinyl Plank Flooring (21.15 sq. ft. /Case)",
+   "retail": 63.24,
+   "reports": 19,
+   "states": 10,
+   "fl": 0,
+   "lee": false,
+   "fl_cities": "",
+   "last": "3 weeks ago",
+   "sources": [
+    "Penny Recon",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 21,
+   "swfl": false,
+   "score": 208.3,
+   "img": "",
+   "zone": "Building Materials / Flooring",
+   "where": "Back of store, flooring and lumber",
+   "url": "https://www.homedepot.com/s/1014175343"
+  },
+  {
    "sku": "1005-874-029",
    "name": "PACKOUT 22 in. Modular 3-Drawer Tool Box With Metal Reinforced Corners",
    "retail": 199.0,
@@ -1197,6 +1197,28 @@
    "zone": "Tools / Work Gear",
    "where": "Front-to-middle, power tools and hand tool aisles",
    "url": "https://www.homedepot.com/s/1005874029"
+  },
+  {
+   "sku": "1010-096-155",
+   "name": "4500 sq. Ft. Turbo Oscillating Sprinkler",
+   "retail": 27.01,
+   "reports": 6,
+   "states": 6,
+   "fl": 1,
+   "lee": false,
+   "fl_cities": "",
+   "last": "Today",
+   "sources": [
+    "PennyCentral",
+    "Penny Pinchin' Mom"
+   ],
+   "age": 0,
+   "swfl": false,
+   "score": 174.7,
+   "img": "https://images.thdstatic.com/productImages/3ab45b41-9974-48e6-9a4c-74fc6dcfa641/svn/husky-oscillating-sprinklers-10506hddi-64_100.jpg",
+   "zone": "General",
+   "where": "Ask a Home Depot associate or check the app aisle number",
+   "url": "https://www.homedepot.com/s/1010096155"
   },
   {
    "sku": "277533",
@@ -2193,27 +2215,6 @@
    "url": "https://www.homedepot.com/s/1001193790"
   },
   {
-   "sku": "412-662",
-   "name": "Banbury Pivoting Double Post Toilet Paper Holder In Spot Resist Brushed Nickel",
-   "retail": 24.98,
-   "reports": 1,
-   "states": 1,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "13 days ago",
-   "sources": [
-    "PennyCentral"
-   ],
-   "age": 13,
-   "swfl": false,
-   "score": 23.8,
-   "img": "https://images.thdstatic.com/productImages/724a2e05-e06c-4146-9f11-f1741048da0c/svn/spot-resist-brushed-nickel-moen-toilet-paper-holders-y2608bn-64_100.jpg",
-   "zone": "Plumbing / Bath",
-   "where": "Back-center of store, near Kitchen and Bath showrooms",
-   "url": "https://www.homedepot.com/s/412662"
-  },
-  {
    "sku": "1006-681-849",
    "name": "14 in. H x 20 ft. L Green Rolled Metal Garden Fence",
    "retail": 18.97,
@@ -2971,27 +2972,6 @@
    "zone": "General",
    "where": "Ask a Home Depot associate or check the app aisle number",
    "url": "https://www.homedepot.com/s/1005143506"
-  },
-  {
-   "sku": "1010096155",
-   "name": "4500 sq. ft. Turbo Oscillating Sprinkler",
-   "retail": 0,
-   "reports": 0,
-   "states": 0,
-   "fl": 0,
-   "lee": false,
-   "fl_cities": "",
-   "last": "",
-   "sources": [
-    "Penny Pinchin' Mom"
-   ],
-   "age": 99,
-   "swfl": false,
-   "score": 4.5,
-   "img": "",
-   "zone": "General",
-   "where": "Ask a Home Depot associate or check the app aisle number",
-   "url": "https://www.homedepot.com/s/1010096155"
   },
   {
    "sku": "251361",
